@@ -1,0 +1,242 @@
+2025-05-28 13:15:59,550 - INFO - Reading input file...
+2025-05-28 13:15:59,628 - INFO - Updating course data...
+2025-05-28 13:15:59,629 - INFO - Processing course: Accounting, Master of Business Administration
+2025-05-28 13:15:59,631 - INFO - Processing course: Accounting, Ph.D.
+2025-05-28 13:15:59,632 - INFO - Processing course: Anthropology, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,633 - INFO - Processing course: Anthropology, Ph.D.
+2025-05-28 13:15:59,633 - INFO - Processing course: Anthropology and Sociology of Religion, Master of Arts
+2025-05-28 13:15:59,635 - INFO - Processing course: Anthropology and Sociology of Religion, Master of Arts in Religious Studies
+2025-05-28 13:15:59,636 - INFO - Processing course: Anthropology and Sociology of Religion, Ph.D.
+2025-05-28 13:15:59,638 - INFO - Processing course: Applied Data Science, Master of Science
+2025-05-28 13:15:59,639 - INFO - Processing course: Art History, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,639 - INFO - Processing course: Art History, Ph.D.
+2025-05-28 13:15:59,640 - INFO - Processing course: Astronomy and Astrophysics, Ph.D.
+2025-05-28 13:15:59,641 - INFO - Processing course: Behavioral Science, Master of Business Administration
+2025-05-28 13:15:59,642 - INFO - Processing course: Behavioral Science, Ph.D.
+2025-05-28 13:15:59,642 - INFO - Processing course: Bible (Hebrew Bible, New Testament), Master of Arts
+2025-05-28 13:15:59,643 - INFO - Processing course: Bible (Hebrew Bible, New Testament), Master of Arts in Religious Studies
+2025-05-28 13:15:59,644 - INFO - Processing course: Bible (Hebrew Bible, New Testament), Ph.D.
+2025-05-28 13:15:59,645 - INFO - Processing course: Biochemistry and Molecular Biophysics, Ph.D.
+2025-05-28 13:15:59,645 - INFO - Processing course: Biomedical Sciences, Master of Science
+2025-05-28 13:15:59,646 - INFO - Processing course: Biophysical Sciences, Ph.D.
+2025-05-28 13:15:59,647 - INFO - Processing course: Business, Master of Business Administration
+2025-05-28 13:15:59,647 - INFO - Processing course: Business, Ph.D.
+2025-05-28 13:15:59,648 - INFO - Processing course: Cancer Biology, Ph.D.
+2025-05-28 13:15:59,649 - INFO - Processing course: Cell and Molecular Biology, Ph.D.
+2025-05-28 13:15:59,650 - INFO - Processing course: Chemistry, Ph.D.
+2025-05-28 13:15:59,651 - INFO - Processing course: Cinema and Media Studies, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,652 - INFO - Processing course: Cinema and Media Studies, Ph.D.
+2025-05-28 13:15:59,653 - INFO - Processing course: Classics, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,653 - INFO - Processing course: Classics, Ph.D.
+2025-05-28 13:15:59,654 - INFO - Processing course: Committee on Conceptual and Historical Studies of Science, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,655 - INFO - Processing course: Committee on Conceptual and Historical Studies of Science, Ph.D.
+2025-05-28 13:15:59,656 - INFO - Processing course: Committee on Theater and Performance Studies, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,657 - INFO - Processing course: Committee on Theater and Performance Studies, Ph.D. (Joint Degree Only)
+2025-05-28 13:15:59,658 - INFO - Processing course: Comparative Human Development, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,659 - INFO - Processing course: Comparative Human Development, Ph.D.
+2025-05-28 13:15:59,660 - INFO - Processing course: Comparative Literature, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,661 - INFO - Processing course: Comparative Literature, Ph.D.
+2025-05-28 13:15:59,661 - INFO - Processing course: Computational Analysis and Public Policy, Master of Science
+2025-05-28 13:15:59,663 - INFO - Processing course: Computational and Applied Mathematics, Master's Program in Computational and Applied Mathematics
+2025-05-28 13:15:59,663 - INFO - Processing course: Computational and Applied Mathematics, Ph.D.
+2025-05-28 13:15:59,664 - INFO - Processing course: Computational Neuroscience, Ph.D.
+2025-05-28 13:15:59,665 - INFO - Processing course: Computational Social Science, Master of Arts
+2025-05-28 13:15:59,667 - INFO - Processing course: Computer Science, Master of Science
+2025-05-28 13:15:59,668 - INFO - Processing course: Computer Science, Ph.D.
+2025-05-28 13:15:59,669 - INFO - Processing course: Data Science, Master of Science
+2025-05-28 13:15:59,669 - INFO - Processing course: Data Science, Ph.D.
+2025-05-28 13:15:59,670 - INFO - Processing course: Development, Regeneration, and Stem Cell Biology, Ph.D.
+2025-05-28 13:15:59,671 - INFO - Processing course: Digital Studies of Language, Culture, and History, Master of Arts
+2025-05-28 13:15:59,672 - INFO - Processing course: Doctor of Comparative Law, D.Comp.L
+2025-05-28 13:15:59,673 - INFO - Processing course: Doctor of Jurisprudence, JSD
+2025-05-28 13:15:59,674 - INFO - Processing course: East Asian Languages and Civilizations, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,675 - INFO - Processing course: East Asian Languages and Civilizations, Ph.D.
+2025-05-28 13:15:59,676 - INFO - Processing course: Ecology and Evolution, Ph.D.
+2025-05-28 13:15:59,678 - INFO - Processing course: Econometrics and Statistics, Master of Business Administration
+2025-05-28 13:15:59,679 - INFO - Processing course: Econometrics and Statistics, Ph.D.
+2025-05-28 13:15:59,679 - INFO - Processing course: Economics (SSD), Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,680 - INFO - Processing course: Economics (SSD), Ph.D.
+2025-05-28 13:15:59,681 - INFO - Processing course: Economics (Booth), Master of Business Administration
+2025-05-28 13:15:59,682 - INFO - Processing course: Economics (Booth), Ph.D.
+2025-05-28 13:15:59,683 - INFO - Processing course: English Language and Literature, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,684 - INFO - Processing course: English Language and Literature, Ph.D.
+2025-05-28 13:15:59,684 - INFO - Processing course: Environmental Science, Master of Science in Environmental Science
+2025-05-28 13:15:59,685 - INFO - Processing course: Evolutionary Biology, Ph.D.
+2025-05-28 13:15:59,686 - INFO - Processing course: Finance, Master of Business Administration
+2025-05-28 13:15:59,687 - INFO - Processing course: Finance, Master of Finance
+2025-05-28 13:15:59,688 - INFO - Processing course: Finance, Ph.D.
+2025-05-28 13:15:59,690 - INFO - Processing course: Financial Mathematics, Master of Science
+2025-05-28 13:15:59,691 - INFO - Processing course: Genetics. Genomics, and Systems Biology, Ph.D.
+2025-05-28 13:15:59,692 - INFO - Processing course: Geophysical Sciences, Ph.D.
+2025-05-28 13:15:59,694 - INFO - Processing course: Germanic Studies, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,695 - INFO - Processing course: Germanic Studies, Ph.D.
+2025-05-28 13:15:59,696 - INFO - Processing course: History, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,697 - INFO - Processing course: History, Ph.D.
+2025-05-28 13:15:59,698 - INFO - Processing course: History of Christianity, Master of Arts
+2025-05-28 13:15:59,699 - INFO - Processing course: History of Christianity, Master of Arts in Religious Studies
+2025-05-28 13:15:59,700 - INFO - Processing course: History of Christianity, Ph.D.
+2025-05-28 13:15:59,700 - INFO - Processing course: History of Judaism, Master of Arts
+2025-05-28 13:15:59,701 - INFO - Processing course: History of Judaism, Master of Arts in Religious Studies
+2025-05-28 13:15:59,702 - INFO - Processing course: History of Judaism, Ph.D.
+2025-05-28 13:15:59,702 - INFO - Processing course: Human Genetics, Ph.D.
+2025-05-28 13:15:59,703 - INFO - Processing course: Immunology, Ph.D.
+2025-05-28 13:15:59,704 - INFO - Processing course: Integrative Biology, Ph.D.
+2025-05-28 13:15:59,705 - INFO - Processing course: Interdisciplinary Scientist Training Program, M.D./Ph.D.
+2025-05-28 13:15:59,705 - INFO - Processing course: International Relations, Master of Arts
+2025-05-28 13:15:59,706 - INFO - Processing course: International Relations, Ph.D.
+2025-05-28 13:15:59,707 - INFO - Processing course: Islamic Studies, Master of Arts
+2025-05-28 13:15:59,708 - INFO - Processing course: Islamic Studies, Master of Arts in Religious Studies
+2025-05-28 13:15:59,709 - INFO - Processing course: Islamic Studies, Ph.D.
+2025-05-28 13:15:59,709 - INFO - Processing course: Juris Doctor, JD
+2025-05-28 13:15:59,710 - INFO - Processing course: Law/Legal Studies, Master of Laws
+2025-05-28 13:15:59,711 - INFO - Processing course: Law/Legal Studies, Master of Legal Studies
+2025-05-28 13:15:59,712 - INFO - Processing course: Law/Legal Studies, D.Comp.L
+2025-05-28 13:15:59,712 - INFO - Processing course: Law/Legal Studies, JSD
+2025-05-28 13:15:59,713 - INFO - Processing course: Liberal Arts, Master of Liberal Arts
+2025-05-28 13:15:59,713 - INFO - Processing course: Linguistics, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,714 - INFO - Processing course: Linguistics, Ph.D.
+2025-05-28 13:15:59,715 - INFO - Processing course: Management Science/Operations Management, Master of Business Administration
+2025-05-28 13:15:59,715 - INFO - Processing course: Management Science/Operations Management, Master of Management
+2025-05-28 13:15:59,716 - INFO - Processing course: Management Science/Operations Management, Ph.D.
+2025-05-28 13:15:59,717 - INFO - Processing course: Marketing, Master of Business Administration
+2025-05-28 13:15:59,718 - INFO - Processing course: Marketing, Ph.D.
+2025-05-28 13:15:59,719 - INFO - Processing course: Master of Arts Program in the Humanities, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,719 - INFO - Processing course: Master of Arts Program in the Social Sciences, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,720 - INFO - Processing course: Master of Divinity, Master of Divinity
+2025-05-28 13:15:59,721 - INFO - Processing course: Master of Engineering, Master of Engineering
+2025-05-28 13:15:59,721 - INFO - Processing course: Mathematics, Ph.D.
+2025-05-28 13:15:59,722 - INFO - Processing course: Medical Doctor, MD
+2025-05-28 13:15:59,723 - INFO - Processing course: Medical Physics, Ph.D.
+2025-05-28 13:15:59,723 - INFO - Processing course: Medical Scientist Training Program, M.D./Ph.D.
+2025-05-28 13:15:59,724 - INFO - Processing course: Medicine, the Social Sciences, and the Humanities, M.D./Ph.D.
+2025-05-28 13:15:59,725 - INFO - Processing course: Microbiology, Ph.D.
+2025-05-28 13:15:59,726 - INFO - Processing course: Middle Eastern Studies, Master of Arts
+2025-05-28 13:15:59,727 - INFO - Processing course: Molecular Engineering, Ph.D.
+2025-05-28 13:15:59,727 - INFO - Processing course: Molecular Metabolism and Nutrition, Ph.D.
+2025-05-28 13:15:59,728 - INFO - Processing course: Music, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,729 - INFO - Processing course: Music, Ph.D.
+2025-05-28 13:15:59,730 - INFO - Processing course: Near Eastern Languages and Civilizations, Master of Arts
+2025-05-28 13:15:59,730 - INFO - Processing course: Near Eastern Languages and Civilizations, Ph.D.
+2025-05-28 13:15:59,731 - INFO - Processing course: Neurobiology, Ph.D.
+2025-05-28 13:15:59,732 - INFO - Processing course: Philosophy, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,733 - INFO - Processing course: Philosophy, Ph.D.
+2025-05-28 13:15:59,734 - INFO - Processing course: Philosophy of Religions, Master of Arts
+2025-05-28 13:15:59,734 - INFO - Processing course: Philosophy of Religions, Master of Arts in Religious Studies
+2025-05-28 13:15:59,735 - INFO - Processing course: Philosophy of Religions, Ph.D.
+2025-05-28 13:15:59,736 - INFO - Processing course: Physics, Ph.D.
+2025-05-28 13:15:59,737 - INFO - Processing course: Political Economy, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,738 - INFO - Processing course: Political Economy, Ph.D.
+2025-05-28 13:15:59,738 - INFO - Processing course: Political Science, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,739 - INFO - Processing course: Political Science, Ph.D.
+2025-05-28 13:15:59,740 - INFO - Processing course: Precision Health, Master of Science
+2025-05-28 13:15:59,741 - INFO - Processing course: Psychology, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,742 - INFO - Processing course: Psychology, Ph.D.
+2025-05-28 13:15:59,742 - INFO - Processing course: Public Health, Master of Public Health
+2025-05-28 13:15:59,743 - INFO - Processing course: Public Health, Master of Science for Clinical Professionals
+2025-05-28 13:15:59,744 - INFO - Processing course: Public Health, Ph.D.
+2025-05-28 13:15:59,745 - INFO - Processing course: Public Policy, Master of Arts (Evening)
+2025-05-28 13:15:59,745 - INFO - Processing course: Public Policy, Master of Arts
+2025-05-28 13:15:59,746 - INFO - Processing course: Public Policy, Master of Public Policy
+2025-05-28 13:15:59,747 - INFO - Processing course: Public Policy, Ph.D.
+2025-05-28 13:15:59,748 - INFO - Processing course: Public Policy with Certificate in Research Methods, Master of Arts
+2025-05-28 13:15:59,748 - INFO - Processing course: Quantum Science and Engineering, Ph.D.
+2025-05-28 13:15:59,749 - INFO - Processing course: Religion, Literature, and Visual Culture, Master of Arts
+2025-05-28 13:15:59,750 - INFO - Processing course: Religion, Literature, and Visual Culture, Master of Arts in Religious Studies
+2025-05-28 13:15:59,750 - INFO - Processing course: Religion, Literature, and Visual Culture, Ph.D.
+2025-05-28 13:15:59,751 - INFO - Processing course: Religions in America, Master of Arts
+2025-05-28 13:15:59,752 - INFO - Processing course: Religions in America, Master of Arts in Religious Studies
+2025-05-28 13:15:59,753 - INFO - Processing course: Religions in America, Ph.D.
+2025-05-28 13:15:59,754 - INFO - Processing course: Religious Ethics, Master of Arts
+2025-05-28 13:15:59,754 - INFO - Processing course: Religious Ethics, Master of Arts in Religious Studies
+2025-05-28 13:15:59,755 - INFO - Processing course: Religious Ethics, Ph.D.
+2025-05-28 13:15:59,756 - INFO - Processing course: Religious Studies, Master of Arts
+2025-05-28 13:15:59,757 - INFO - Processing course: Religious Studies, Master of Arts in Religious Studies
+2025-05-28 13:15:59,757 - INFO - Processing course: Religious Studies, Master of Divinity
+2025-05-28 13:15:59,758 - INFO - Processing course: Religious Studies, Ph.D.
+2025-05-28 13:15:59,759 - INFO - Processing course: Romance Languages and Literatures, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,759 - INFO - Processing course: Romance Languages and Literatures, Ph.D.
+2025-05-28 13:15:59,760 - INFO - Processing course: Slavic Languages and Literatures, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,761 - INFO - Processing course: Slavic Languages and Literatures, Ph.D.
+2025-05-28 13:15:59,762 - INFO - Processing course: Social Sector Leadership and Nonprofit Management, Master of Arts SSL
+2025-05-28 13:15:59,763 - INFO - Processing course: Social Thought, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,764 - INFO - Processing course: Social Thought, Ph.D.
+2025-05-28 13:15:59,764 - INFO - Processing course: Social Work, Social Policy, and Social Administration, Master of Arts in Social Work
+2025-05-28 13:15:59,765 - INFO - Processing course: Social Work, Social Policy, and Social Administration, Ph.D.
+2025-05-28 13:15:59,766 - INFO - Processing course: Sociology, Master of Arts Program in the Social Sciences
+2025-05-28 13:15:59,767 - INFO - Processing course: Sociology, Ph.D.
+2025-05-28 13:15:59,768 - INFO - Processing course: South Asian Languages and Civilizations, Master of Arts Program in the Humanities
+2025-05-28 13:15:59,768 - INFO - Processing course: South Asian Languages and Civilizations, Ph.D.
+2025-05-28 13:15:59,769 - INFO - Processing course: Statistics, Master of Science
+2025-05-28 13:15:59,770 - INFO - Processing course: Statistics, Ph.D.
+2025-05-28 13:15:59,771 - INFO - Processing course: Theology, Master of Arts
+2025-05-28 13:15:59,771 - INFO - Processing course: Theology, Master of Arts in Religious Studies
+2025-05-28 13:15:59,773 - INFO - Processing course: Theology, Master of Divinity
+2025-05-28 13:15:59,773 - INFO - Processing course: Theology, Ph.D.
+2025-05-28 13:15:59,774 - INFO - Processing course: Visual Arts, Master of Fine Arts
+2025-05-28 13:15:59,774 - INFO - Processing course: Anthropology, BA
+2025-05-28 13:15:59,775 - INFO - Processing course: Art History, BA
+2025-05-28 13:15:59,775 - INFO - Processing course: Astronomy and Astrophysics, BA
+2025-05-28 13:15:59,775 - INFO - Processing course: Astronomy and Astrophysics, BS
+2025-05-28 13:15:59,776 - INFO - Processing course: Biological Chemistry, BS, MS
+2025-05-28 13:15:59,776 - INFO - Processing course: Biological Sciences, BA
+2025-05-28 13:15:59,778 - INFO - Processing course: Chemistry, BA
+2025-05-28 13:15:59,779 - INFO - Processing course: Chemistry, BS
+2025-05-28 13:15:59,779 - INFO - Processing course: Chemistry, BS/MS
+2025-05-28 13:15:59,780 - INFO - Processing course: Chicago Studies, BA
+2025-05-28 13:15:59,781 - INFO - Processing course: Cinema and Media Studies, BA
+2025-05-28 13:15:59,782 - INFO - Processing course: Comparative Human Development, BA
+2025-05-28 13:15:59,783 - INFO - Processing course: Comparative Literature, BA
+2025-05-28 13:15:59,783 - INFO - Processing course: Computational and Applied Mathematics, BS
+2025-05-28 13:15:59,784 - INFO - Processing course: Computational Social Science, BA/MA
+2025-05-28 13:15:59,785 - INFO - Processing course: Computational Analysis and Public Policy, BA/MS
+2025-05-28 13:15:59,785 - INFO - Processing course: Computer Science, BA
+2025-05-28 13:15:59,786 - INFO - Processing course: Computer Science, BS
+2025-05-28 13:15:59,786 - INFO - Processing course: Computer Science, BA/MS
+2025-05-28 13:15:59,787 - INFO - Processing course: Computer Science, BS/MS
+2025-05-28 13:15:59,787 - INFO - Processing course: Creative Writing, BA
+2025-05-28 13:15:59,788 - INFO - Processing course: Crown Family School of Social Work, Policy, and Practice, BA/MA
+2025-05-28 13:15:59,788 - INFO - Processing course: Data Science, BA
+2025-05-28 13:15:59,788 - INFO - Processing course: Digital Studies of Language, Culture, and History, BA/MA
+2025-05-28 13:15:59,789 - INFO - Processing course: Education and Teaching Certification, BA/MAT
+2025-05-28 13:15:59,789 - INFO - Processing course: English Language and Literature, BA
+2025-05-28 13:15:59,790 - INFO - Processing course: Environmental Science, BS
+2025-05-28 13:15:59,791 - INFO - Processing course: Environmental and Urban Studies, BA
+2025-05-28 13:15:59,792 - INFO - Processing course: Fundamentals: Issues and Texts, BA
+2025-05-28 13:15:59,792 - INFO - Processing course: Gender and Sexuality Studies, BA
+2025-05-28 13:15:59,793 - INFO - Processing course: Geographical Sciences, BA
+2025-05-28 13:15:59,794 - INFO - Processing course: Geophysical Sciences, BA
+2025-05-28 13:15:59,795 - INFO - Processing course: Geophysical Sciences, BS
+2025-05-28 13:15:59,796 - INFO - Processing course: Global Studies, BA
+2025-05-28 13:15:59,797 - INFO - Processing course: Humanities, BA/MA
+2025-05-28 13:15:59,797 - INFO - Processing course: History, BA
+2025-05-28 13:15:59,798 - INFO - Processing course: History, BA
+2025-05-28 13:15:59,799 - INFO - Processing course: Interdisciplinary Studies in the Humanities, BA
+2025-05-28 13:15:59,800 - INFO - Processing course: International Relations, BA/MA
+2025-05-28 13:15:59,800 - INFO - Processing course: Jewish Studies, BA
+2025-05-28 13:15:59,801 - INFO - Processing course: Latin American and Caribbean Studies, BA
+2025-05-28 13:15:59,802 - INFO - Processing course: Law, BA
+2025-05-28 13:15:59,802 - INFO - Processing course: Mathematics, BA
+2025-05-28 13:15:59,802 - INFO - Processing course: Mathematics, BS
+2025-05-28 13:15:59,803 - INFO - Processing course: Mathematics, BA/MS
+2025-05-28 13:15:59,804 - INFO - Processing course: Mathematics, BS/MS
+2025-05-28 13:15:59,805 - INFO - Processing course: Middle Eastern Studies, BA/MA
+2025-05-28 13:15:59,806 - INFO - Processing course: Medieval Studies, BA
+2025-05-28 13:15:59,806 - INFO - Processing course: Music, BA
+2025-05-28 13:15:59,807 - INFO - Processing course: Neuroscience, BA
+2025-05-28 13:15:59,808 - INFO - Processing course: Neuroscience, BS
+2025-05-28 13:15:59,809 - INFO - Processing course: Physics, BA
+2025-05-28 13:15:59,810 - INFO - Processing course: Political Science, BA
+2025-05-28 13:15:59,811 - INFO - Processing course: Psychology, BA
+2025-05-28 13:15:59,812 - INFO - Processing course: Public Policy Studies, BA
+2025-05-28 13:15:59,813 - INFO - Processing course: Religious Studies, BA
+2025-05-28 13:15:59,815 - INFO - Processing course: Social Sciences, BA/MA
+2025-05-28 13:15:59,816 - INFO - Processing course: Sociology, BA
+2025-05-28 13:15:59,817 - INFO - Processing course: Statistics, BA
+2025-05-28 13:15:59,818 - INFO - Processing course: Statistics, BS
+2025-05-28 13:15:59,819 - INFO - Processing course: Statistics, BA/MS
+2025-05-28 13:15:59,819 - INFO - Processing course: Statistics, BS/MS
+2025-05-28 13:15:59,820 - INFO - Processing course: Theater and Performance Studies, BA
+2025-05-28 13:15:59,821 - INFO - Processing course: Tutorial Studies, BA
+2025-05-28 13:15:59,822 - INFO - Processing course: Visual Arts, BA
+2025-05-28 13:15:59,823 - INFO - Saving to D:\python\University of Chicago\uchicago_all_courses_updated.xlsx
+2025-05-28 13:16:00,276 - INFO - Update complete

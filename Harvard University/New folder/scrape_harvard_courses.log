@@ -1,0 +1,426 @@
+2025-05-19 08:57:56,669 - INFO - Starting Harvard course scraping...
+2025-05-19 08:57:59,095 - INFO - Edge WebDriver initialized.
+2025-05-19 08:57:59,096 - INFO - Accessing https://www.harvard.edu/academics/programs/
+2025-05-19 08:58:03,128 - INFO - Found 0 program links
+2025-05-19 08:58:05,368 - INFO - WebDriver closed.
+2025-05-19 08:58:05,370 - WARNING - No courses scraped.
+2025-05-19 09:00:07,736 - INFO - Starting Harvard course scraping...
+2025-05-19 09:00:10,070 - INFO - Edge WebDriver initialized.
+2025-05-19 09:00:10,070 - INFO - Accessing https://www.harvard.edu/academics/
+2025-05-19 09:00:20,783 - INFO - Found 8 potential links at https://www.harvard.edu/academics/
+2025-05-19 09:00:20,785 - INFO - Scraping Undergraduate Degrees (Undergraduate)
+2025-05-19 09:00:20,788 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=undergraduate
+2025-05-19 09:00:23,579 - ERROR - Error scraping https://www.harvard.edu//programs/?degree_levels=undergraduate: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:23,580 - INFO - Scraping Graduate Degrees (Postgraduate)
+2025-05-19 09:00:23,581 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=graduate
+2025-05-19 09:00:26,129 - ERROR - Error scraping https://www.harvard.edu//programs/?degree_levels=graduate: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:26,130 - INFO - Scraping Honorary Degrees (Unknown)
+2025-05-19 09:00:26,131 - INFO - Loading program page: https://www.harvard.edu/about/history/honorary-degrees/
+2025-05-19 09:00:29,134 - ERROR - Error scraping https://www.harvard.edu/about/history/honorary-degrees/: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:29,135 - INFO - Scraping Find your path with our academic program browser (Unknown)
+2025-05-19 09:00:29,136 - INFO - Loading program page: https://www.harvard.edu/programs/
+2025-05-19 09:00:31,325 - ERROR - Error scraping https://www.harvard.edu/programs/: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:31,326 - INFO - Scraping Undergraduate programs (Undergraduate)
+2025-05-19 09:00:31,327 - INFO - Loading program page: https://www.harvard.edu/programs/?degree_levels=undergraduate
+2025-05-19 09:00:33,024 - ERROR - Error scraping https://www.harvard.edu/programs/?degree_levels=undergraduate: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:33,026 - INFO - Scraping Graduate programs (Postgraduate)
+2025-05-19 09:00:33,027 - INFO - Loading program page: https://www.harvard.edu/programs/?degree_levels=graduate
+2025-05-19 09:00:34,915 - ERROR - Error scraping https://www.harvard.edu/programs/?degree_levels=graduate: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:34,916 - INFO - Scraping For Boston and Cambridge high school students (Unknown)
+2025-05-19 09:00:34,916 - INFO - Loading program page: https://dce.harvard.edu/our-programs/crimson-summer-academy-harvard/
+2025-05-19 09:00:42,874 - ERROR - Error scraping https://dce.harvard.edu/our-programs/crimson-summer-academy-harvard/: Message: invalid selector: An invalid or illegal selector was specified
+  (Session info: MicrosoftEdge=136.0.3240.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalid-selector-exception
+Stacktrace:
+	GetHandleVerifier [0x00007FF66E37F965+25029]
+	(No symbol) [0x00007FF66E2D4970]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E5DAA6A+1947706]
+	(No symbol) [0x00007FF66E0A230C]
+	(No symbol) [0x00007FF66E0A4B9C]
+	(No symbol) [0x00007FF66E0A4C6F]
+	(No symbol) [0x00007FF66E0E790B]
+	(No symbol) [0x00007FF66E0E804B]
+	(No symbol) [0x00007FF66E128CA7]
+	(No symbol) [0x00007FF66E1090CF]
+	(No symbol) [0x00007FF66E0DE15D]
+	(No symbol) [0x00007FF66E126698]
+	(No symbol) [0x00007FF66E108DF3]
+	(No symbol) [0x00007FF66E0DD6A6]
+	(No symbol) [0x00007FF66E0DCBB3]
+	(No symbol) [0x00007FF66E0DD4D3]
+	(No symbol) [0x00007FF66E1E5F0D]
+	(No symbol) [0x00007FF66E1F3AAF]
+	(No symbol) [0x00007FF66E1EC49F]
+	Microsoft::Applications::Events::EventProperty::to_string [0x00007FF66E444A1A+284650]
+	(No symbol) [0x00007FF66E2E2301]
+	(No symbol) [0x00007FF66E2DADA4]
+	(No symbol) [0x00007FF66E2DAEF3]
+	(No symbol) [0x00007FF66E2CCB36]
+	BaseThreadInitThunk [0x00007FFA2A1FE8D7+23]
+	RtlUserThreadStart [0x00007FFA2B05C5DC+44]
+
+2025-05-19 09:00:42,875 - INFO - Scraping High school sophomores, juniors, and seniors (Unknown)
+2025-05-19 09:00:42,876 - INFO - Loading program page: http://www.summer.harvard.edu/high-school-programs
+2025-05-19 09:00:50,652 - INFO - WebDriver closed.
+2025-05-19 09:02:08,833 - INFO - Starting Harvard course scraping...
+2025-05-19 09:02:11,219 - INFO - Edge WebDriver initialized.
+2025-05-19 09:02:11,220 - INFO - Accessing https://www.harvard.edu/academics/
+2025-05-19 09:02:22,175 - INFO - Found 8 potential links at https://www.harvard.edu/academics/
+2025-05-19 09:02:22,177 - INFO - Scraping Undergraduate Degrees (Undergraduate)
+2025-05-19 09:02:22,178 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=undergraduate (Attempt 1)
+2025-05-19 09:03:48,167 - INFO - Extracted details for Undergraduate Degrees
+2025-05-19 09:03:48,168 - INFO - Scraping Graduate Degrees (Postgraduate)
+2025-05-19 09:03:48,168 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=graduate (Attempt 1)
+2025-05-19 09:05:13,140 - INFO - Extracted details for Graduate Degrees
+2025-05-19 09:05:13,141 - INFO - Scraping Honorary Degrees (Unknown)
+2025-05-19 09:05:13,142 - INFO - Loading program page: https://www.harvard.edu/about/history/honorary-degrees/ (Attempt 1)
+2025-05-19 09:06:37,698 - INFO - Extracted details for Honorary Degrees
+2025-05-19 09:06:37,699 - INFO - Scraping Find your path with our academic program browser (Unknown)
+2025-05-19 09:06:37,700 - INFO - Loading program page: https://www.harvard.edu/programs/ (Attempt 1)
+2025-05-19 09:08:02,672 - INFO - Extracted details for Find your path with our academic program browser
+2025-05-19 09:08:02,674 - INFO - Scraping Undergraduate programs (Undergraduate)
+2025-05-19 09:08:02,677 - INFO - Loading program page: https://www.harvard.edu/programs/?degree_levels=undergraduate (Attempt 1)
+2025-05-19 09:09:26,786 - INFO - Extracted details for Undergraduate programs
+2025-05-19 09:09:26,787 - INFO - Scraping Graduate programs (Postgraduate)
+2025-05-19 09:09:26,789 - INFO - Loading program page: https://www.harvard.edu/programs/?degree_levels=graduate (Attempt 1)
+2025-05-19 09:10:51,573 - INFO - Extracted details for Graduate programs
+2025-05-19 09:10:51,574 - INFO - Scraping For Boston and Cambridge high school students (Unknown)
+2025-05-19 09:10:51,574 - INFO - Loading program page: https://dce.harvard.edu/our-programs/crimson-summer-academy-harvard/ (Attempt 1)
+2025-05-19 09:12:00,395 - INFO - Extracted details for For Boston and Cambridge high school students
+2025-05-19 09:12:00,396 - INFO - Scraping High school sophomores, juniors, and seniors (Unknown)
+2025-05-19 09:12:00,398 - INFO - Loading program page: http://www.summer.harvard.edu/high-school-programs (Attempt 1)
+2025-05-19 09:13:00,195 - INFO - Extracted details for High school sophomores, juniors, and seniors
+2025-05-19 09:13:00,195 - INFO - Accessing https://hls.harvard.edu/academics/degree-programs
+2025-05-19 09:13:08,252 - INFO - Found 17 potential links at https://hls.harvard.edu/academics/degree-programs
+2025-05-19 09:13:08,253 - INFO - Scraping J.D. Program (Postgraduate)
+2025-05-19 09:13:08,253 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/jd-program/ (Attempt 1)
+2025-05-19 09:13:51,080 - INFO - Extracted details for J.D. Program
+2025-05-19 09:13:51,081 - INFO - Scraping Joint Degrees and Special Programs (Postgraduate)
+2025-05-19 09:13:51,082 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/ (Attempt 1)
+2025-05-19 09:14:44,340 - INFO - Extracted details for Joint Degrees and Special Programs
+2025-05-19 09:14:44,341 - INFO - Scraping Graduate Admissions & Aid (Postgraduate)
+2025-05-19 09:14:44,342 - INFO - Loading program page: https://hls.harvard.edu/graduate-program/ (Attempt 1)
+2025-05-19 09:15:39,611 - INFO - Extracted details for Graduate Admissions & Aid
+2025-05-19 09:15:39,612 - INFO - Scraping Degree Programs (Postgraduate)
+2025-05-19 09:15:39,612 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/ (Attempt 1)
+2025-05-19 09:16:32,788 - INFO - Extracted details for Degree Programs
+2025-05-19 09:16:32,788 - INFO - Scraping Research Programs (Postgraduate)
+2025-05-19 09:16:32,789 - INFO - Loading program page: https://hls.harvard.edu/research-programs-centers/ (Attempt 1)
+2025-05-19 09:17:26,196 - INFO - Extracted details for Research Programs
+2025-05-19 09:17:26,197 - INFO - Scraping Pre-law Programs (Postgraduate)
+2025-05-19 09:17:26,197 - INFO - Loading program page: https://hls.harvard.edu/professional-and-lifelong-learning/pre-law-programs/ (Attempt 1)
+2025-05-19 09:18:19,468 - INFO - Extracted details for Pre-law Programs
+2025-05-19 09:18:19,469 - INFO - Scraping LL.M. Program (Postgraduate)
+2025-05-19 09:18:19,470 - INFO - Loading program page: https://hls.harvard.edu/graduate-program/ll-m-program/ (Attempt 1)
+2025-05-19 09:19:12,878 - INFO - Extracted details for LL.M. Program
+2025-05-19 09:19:12,879 - INFO - Scraping S.J.D. Program (Postgraduate)
+2025-05-19 09:19:12,880 - INFO - Loading program page: https://hls.harvard.edu/graduate-program/sjd-program/ (Attempt 1)
+2025-05-19 09:20:05,838 - INFO - Extracted details for S.J.D. Program
+2025-05-19 09:20:05,840 - INFO - Scraping Joint Degree Program in Law and Business (Postgraduate)
+2025-05-19 09:20:05,841 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/joint-degree-program-in-law-and-business/ (Attempt 1)
+2025-05-19 09:20:49,156 - INFO - Extracted details for Joint Degree Program in Law and Business
+2025-05-19 09:20:49,158 - INFO - Scraping Joint Degree Program in Law and Government (Postgraduate)
+2025-05-19 09:20:49,159 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/joint-degree-program-in-law-and-government/ (Attempt 1)
+2025-05-19 09:21:32,747 - INFO - Extracted details for Joint Degree Program in Law and Government
+2025-05-19 09:21:32,747 - INFO - Scraping Joint Degree in Law and Public Health (Postgraduate)
+2025-05-19 09:21:32,748 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/joint-degree-in-law-and-public-health/ (Attempt 1)
+2025-05-19 09:22:15,782 - INFO - Extracted details for Joint Degree in Law and Public Health
+2025-05-19 09:22:15,784 - INFO - Scraping Joint Program in Law and Urban Planning (Postgraduate)
+2025-05-19 09:22:15,785 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/joint-program-in-law-and-urban-planning/ (Attempt 1)
+2025-05-19 09:22:59,670 - INFO - Extracted details for Joint Program in Law and Urban Planning
+2025-05-19 09:22:59,671 - INFO - Scraping Coordinated JD/PhD Program (Postgraduate)
+2025-05-19 09:22:59,672 - INFO - Loading program page: https://hls.harvard.edu/academics/degree-programs/special-programs/coordinated-jd-phd-program/ (Attempt 1)
+2025-05-19 09:23:42,660 - INFO - Extracted details for Coordinated JD/PhD Program
+2025-05-19 09:23:42,662 - INFO - Scraping Harvard Law School and University of Cambridge J.D./LL.M. Joint Degree Program (Postgraduate)
+2025-05-19 09:23:42,664 - INFO - Loading program page: https://hls.harvard.edu/ils/opportunities-abroad/hls-cambridge-jd-llm-joint-degree-program/ (Attempt 1)
+2025-05-19 09:24:36,094 - INFO - Extracted details for Harvard Law School and University of Cambridge J.D./LL.M. Joint Degree Program
+2025-05-19 09:24:36,095 - INFO - Accessing https://www.hbs.edu/mba/academics/curriculum
+2025-05-19 09:24:43,652 - INFO - Found 5 potential links at https://www.hbs.edu/mba/academics/curriculum
+2025-05-19 09:24:43,654 - INFO - Scraping Joint Degree Programs (Postgraduate)
+2025-05-19 09:24:43,656 - INFO - Loading program page: https://www.harvard.edu/mba/academic-experience/joint-degree-programs (Attempt 1)
+2025-05-19 09:26:09,984 - INFO - Extracted details for Joint Degree Programs
+2025-05-19 09:26:09,986 - INFO - Scraping Academic Programs (Postgraduate)
+2025-05-19 09:26:09,987 - INFO - Loading program page: https://www.harvard.edu/about/academic-programs (Attempt 1)
+2025-05-19 09:27:35,505 - INFO - Extracted details for Academic Programs
+2025-05-19 09:27:35,506 - INFO - Scraping PhD Programs (Postgraduate)
+2025-05-19 09:27:35,507 - INFO - Loading program page: https://www.hbs.edu/doctoral/phd-programs/Pages/default.aspx (Attempt 1)
+2025-05-19 09:28:52,574 - INFO - Extracted details for PhD Programs
+2025-05-19 09:28:52,576 - INFO - Scraping Programs (Postgraduate)
+2025-05-19 09:28:52,577 - INFO - Loading program page: https://www.exed.hbs.edu/programs (Attempt 1)
+2025-05-19 09:29:48,274 - INFO - Extracted details for Programs
+2025-05-19 09:29:48,275 - INFO - Scraping FAQs for Alumni Virtual Programs (Postgraduate)
+2025-05-19 09:29:48,276 - INFO - Loading program page: https://www.alumni.hbs.edu/events/Pages/virtualprograms_faqs-no_recordings.aspx (Attempt 1)
+2025-05-19 09:31:03,437 - INFO - Extracted details for FAQs for Alumni Virtual Programs
+2025-05-19 09:31:03,438 - INFO - Accessing https://extension.harvard.edu/academics/graduate-degrees
+2025-05-19 09:31:14,676 - INFO - Found 34 potential links at https://extension.harvard.edu/academics/graduate-degrees
+2025-05-19 09:31:14,678 - INFO - Scraping Take a Course (Continuing Education)
+2025-05-19 09:31:14,679 - INFO - Loading program page: https://www.harvard.edu/academics/programs/take-a-course/ (Attempt 1)
+2025-05-19 09:32:38,832 - INFO - Extracted details for Take a Course
+2025-05-19 09:32:38,833 - INFO - Scraping Premedical Program (Continuing Education)
+2025-05-19 09:32:38,834 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/premedical-program/ (Attempt 1)
+2025-05-19 09:33:34,992 - INFO - Extracted details for Premedical Program
+2025-05-19 09:33:34,993 - INFO - Scraping Anthropology Master's Degree ProgramExplore human cultures and societies. (Postgraduate)
+2025-05-19 09:33:34,993 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/anthropology-graduate-program/ (Attempt 1)
+2025-05-19 09:34:28,984 - INFO - Extracted details for Anthropology Master's Degree ProgramExplore human cultures and societies.
+2025-05-19 09:34:28,986 - INFO - Scraping Biology Master's Degree ProgramLearn how to apply critical thinking to real-world scenarios in the life sciences while exploring cutting-edge research and theory. (Postgraduate)
+2025-05-19 09:34:28,987 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/biology-graduate-program/ (Attempt 1)
+2025-05-19 09:35:25,823 - INFO - Extracted details for Biology Master's Degree ProgramLearn how to apply critical thinking to real-world scenarios in the life sciences while exploring cutting-edge research and theory.
+2025-05-19 09:35:25,825 - INFO - Scraping Biotechnology Master's Degree ProgramGain insight into the latest biotechnology discoveries and trends. (Postgraduate)
+2025-05-19 09:35:25,826 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/biotechnology-graduate-program/ (Attempt 1)
+2025-05-19 09:36:42,705 - INFO - Extracted details for Biotechnology Master's Degree ProgramGain insight into the latest biotechnology discoveries and trends.
+2025-05-19 09:36:42,706 - INFO - Scraping Computer Science Master’s Degree ProgramDevelop advanced computational and software development skills and knowledge to solve real-world challenges in the digital age. (Postgraduate)
+2025-05-19 09:36:42,707 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/computer-science-masters-degree-program/ (Attempt 1)
+2025-05-19 09:37:55,417 - INFO - Extracted details for Computer Science Master’s Degree ProgramDevelop advanced computational and software development skills and knowledge to solve real-world challenges in the digital age.
+2025-05-19 09:37:55,418 - INFO - Scraping Creative Writing and Literature Master's Degree ProgramUnlock your creative potential and hone your unique voice. (Postgraduate)
+2025-05-19 09:37:55,419 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/creative-writing-and-literature-graduate-program/ (Attempt 1)
+2025-05-19 09:38:50,103 - INFO - Extracted details for Creative Writing and Literature Master's Degree ProgramUnlock your creative potential and hone your unique voice.
+2025-05-19 09:38:50,104 - INFO - Scraping Cybersecurity Master's Degree ProgramBuild a strong foundation and detailed technical knowledge in security, privacy, and threat intelligence. (Postgraduate)
+2025-05-19 09:38:50,105 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/cybersecurity-graduate-program/ (Attempt 1)
+2025-05-19 09:39:44,995 - INFO - Extracted details for Cybersecurity Master's Degree ProgramBuild a strong foundation and detailed technical knowledge in security, privacy, and threat intelligence.
+2025-05-19 09:39:44,997 - INFO - Scraping Data Science Master's Degree ProgramDevelop the technical and analytical skills you need to discover, analyze, model, and visualize information in today's data-rich world. (Postgraduate)
+2025-05-19 09:39:44,998 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/data-science-graduate-program/ (Attempt 1)
+2025-05-19 09:40:39,471 - INFO - Extracted details for Data Science Master's Degree ProgramDevelop the technical and analytical skills you need to discover, analyze, model, and visualize information in today's data-rich world.
+2025-05-19 09:40:39,472 - INFO - Scraping Digital Media Design Master's Degree ProgramDeepen your knowledge and skills to create dynamic digital content (Postgraduate)
+2025-05-19 09:40:39,472 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/digital-media-design-graduate-program/ (Attempt 1)
+2025-05-19 09:41:35,531 - INFO - Extracted details for Digital Media Design Master's Degree ProgramDeepen your knowledge and skills to create dynamic digital content
+2025-05-19 09:41:35,532 - INFO - Scraping English Master's Degree ProgramDeepen your understanding of fiction, poetry, and drama while learning to analyze and interpret literary texts. (Postgraduate)
+2025-05-19 09:41:35,533 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/english-graduate-program/ (Attempt 1)
+2025-05-19 09:42:30,142 - INFO - Extracted details for English Master's Degree ProgramDeepen your understanding of fiction, poetry, and drama while learning to analyze and interpret literary texts.
+2025-05-19 09:42:30,144 - INFO - Scraping Finance Master's Degree ProgramGain specialized knowledge in financial analysis and planning to advance in today's global economy. (Postgraduate)
+2025-05-19 09:42:30,146 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/finance-graduate-program/ (Attempt 1)
+2025-05-19 09:43:25,675 - INFO - Extracted details for Finance Master's Degree ProgramGain specialized knowledge in financial analysis and planning to advance in today's global economy.
+2025-05-19 09:43:25,677 - INFO - Scraping Global Development Practice Master's Degree ProgramGain knowledge, practical skills, and an interdisciplinary perspective on global development issues. (Postgraduate)
+2025-05-19 09:43:25,678 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/global-development-practice-graduate-program/ (Attempt 1)
+2025-05-19 09:44:21,194 - INFO - Extracted details for Global Development Practice Master's Degree ProgramGain knowledge, practical skills, and an interdisciplinary perspective on global development issues.
+2025-05-19 09:44:21,196 - INFO - Scraping Government Master's Degree ProgramGain in-depth knowledge of government systems to make a difference in the world. (Postgraduate)
+2025-05-19 09:44:21,197 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/government-graduate-program/ (Attempt 1)
+2025-05-19 09:45:16,813 - INFO - Extracted details for Government Master's Degree ProgramGain in-depth knowledge of government systems to make a difference in the world.
+2025-05-19 09:45:16,814 - INFO - Scraping History Master's Degree ProgramExamine the past through a variety of critical approaches. (Postgraduate)
+2025-05-19 09:45:16,814 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/history-graduate-program/ (Attempt 1)
+2025-05-19 09:46:12,846 - INFO - Extracted details for History Master's Degree ProgramExamine the past through a variety of critical approaches.
+2025-05-19 09:46:12,847 - INFO - Scraping Industrial-Organizational Psychology Master's Degree ProgramOptimize organizations and empower employees through a social science lens. (Postgraduate)
+2025-05-19 09:46:12,849 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/industrial-organizational-psychology-graduate-program/ (Attempt 1)
+2025-05-19 09:47:08,673 - INFO - Extracted details for Industrial-Organizational Psychology Master's Degree ProgramOptimize organizations and empower employees through a social science lens.
+2025-05-19 09:47:08,674 - INFO - Scraping International Relations Master's Degree ProgramExplore the complexities of foreign affairs and gain a global perspective. (Postgraduate)
+2025-05-19 09:47:08,675 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/international-relations-graduate-program/ (Attempt 1)
+2025-05-19 09:47:53,011 - INFO - Extracted details for International Relations Master's Degree ProgramExplore the complexities of foreign affairs and gain a global perspective.
+2025-05-19 09:47:53,012 - INFO - Scraping Journalism Master's Degree ProgramGain the writing and digital storytelling skills necessary for success as a journalist or communications professional. (Postgraduate)
+2025-05-19 09:47:53,012 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/journalism-graduate-program/ (Attempt 1)
+2025-05-19 09:48:48,536 - INFO - Extracted details for Journalism Master's Degree ProgramGain the writing and digital storytelling skills necessary for success as a journalist or communications professional.
+2025-05-19 09:48:48,538 - INFO - Scraping Management Master's Degree ProgramExpand your leadership skills and position yourself for the next step in your career. (Postgraduate)
+2025-05-19 09:48:48,539 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/management-graduate-program/ (Attempt 1)
+2025-05-19 09:49:43,416 - INFO - Extracted details for Management Master's Degree ProgramExpand your leadership skills and position yourself for the next step in your career.
+2025-05-19 09:49:43,417 - INFO - Scraping Mathematics for Teaching Master's Degree ProgramIncrease your impact in the classroom by learning new strategies from Harvard-trained faculty. (Postgraduate)
+2025-05-19 09:49:43,419 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/mathematics-for-teaching-graduate-program/ (Attempt 1)
+2025-05-19 09:50:38,694 - INFO - Extracted details for Mathematics for Teaching Master's Degree ProgramIncrease your impact in the classroom by learning new strategies from Harvard-trained faculty.
+2025-05-19 09:50:38,695 - INFO - Scraping Museum Studies Master's Degree ProgramAdvance your museum career and discover new ways to create enriching experiences and engage patrons. (Postgraduate)
+2025-05-19 09:50:38,696 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/museum-studies-graduate-program/ (Attempt 1)
+2025-05-19 09:51:33,651 - INFO - Extracted details for Museum Studies Master's Degree ProgramAdvance your museum career and discover new ways to create enriching experiences and engage patrons.
+2025-05-19 09:51:33,652 - INFO - Scraping Psychology Master's Degree ProgramDeepen your understanding of human behavior. Advance your career. (Postgraduate)
+2025-05-19 09:51:33,655 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/psychology-graduate-program/ (Attempt 1)
+2025-05-19 09:52:29,253 - INFO - Extracted details for Psychology Master's Degree ProgramDeepen your understanding of human behavior. Advance your career.
+2025-05-19 09:52:29,254 - INFO - Scraping Religion Master's Degree ProgramExplore the history, texts, and functions of religion within different societies and cultures. (Postgraduate)
+2025-05-19 09:52:29,255 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/religion-graduate-program/ (Attempt 1)
+2025-05-19 09:53:25,378 - INFO - Extracted details for Religion Master's Degree ProgramExplore the history, texts, and functions of religion within different societies and cultures.
+2025-05-19 09:53:25,380 - INFO - Scraping Sustainability Master's Degree ProgramLearn to evaluate and design viable solutions to help build a more sustainable future (Postgraduate)
+2025-05-19 09:53:25,381 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/sustainability-graduate-program/ (Attempt 1)
+2025-05-19 09:54:20,990 - INFO - Extracted details for Sustainability Master's Degree ProgramLearn to evaluate and design viable solutions to help build a more sustainable future
+2025-05-19 09:54:20,991 - INFO - Scraping Systems Engineering Master's Degree ProgramMaster the skills you need to design and manage complex information systems. (Postgraduate)
+2025-05-19 09:54:20,992 - INFO - Loading program page: https://extension.harvard.edu/academics/programs/systems-engineering-masters-degree-program/ (Attempt 1)
+2025-05-19 09:55:16,971 - INFO - Extracted details for Systems Engineering Master's Degree ProgramMaster the skills you need to design and manage complex information systems.
+2025-05-19 09:55:20,222 - INFO - WebDriver closed.
+2025-05-19 09:55:20,286 - INFO - Saved 52 courses to D:\python\Harvard University\harvard_courses.csv
+2025-05-19 09:58:44,218 - ERROR - No such comm target registered: jupyter.widget.control
+2025-05-19 09:58:44,221 - WARNING - No such comm: 918b4d33-996f-4e30-8287-6118b0592363
+2025-05-19 10:08:38,278 - INFO - Starting Harvard course scraping...
+2025-05-19 10:08:41,151 - INFO - Edge WebDriver initialized.
+2025-05-19 10:08:41,152 - INFO - Accessing https://www.harvard.edu/academics/
+2025-05-19 10:08:52,123 - INFO - Found 8 potential links at https://www.harvard.edu/academics/
+2025-05-19 10:08:52,125 - INFO - Scraping Undergraduate Degrees (Undergraduate)
+2025-05-19 10:08:52,127 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=undergraduate (Attempt 1)
+2025-05-19 10:10:17,257 - INFO - Extracted details for Undergraduate Degrees
+2025-05-19 10:10:17,259 - INFO - Scraping Graduate Degrees (Postgraduate)
+2025-05-19 10:10:17,261 - INFO - Loading program page: https://www.harvard.edu//programs/?degree_levels=graduate (Attempt 1)
+2025-05-19 10:11:40,186 - INFO - Extracted details for Graduate Degrees
+2025-05-19 10:11:40,188 - INFO - Scraping Honorary Degrees (Unknown)
+2025-05-19 10:11:40,189 - INFO - Loading program page: https://www.harvard.edu/about/history/honorary-degrees/ (Attempt 1)
+2025-05-19 10:13:04,750 - INFO - Extracted details for Honorary Degrees
+2025-05-19 10:13:04,751 - INFO - Scraping Find your path with our academic program browser (Unknown)
+2025-05-19 10:13:04,751 - INFO - Loading program page: https://www.harvard.edu/programs/ (Attempt 1)
+2025-05-19 10:14:27,631 - INFO - Extracted details for Find your path with our academic program browser
+2025-05-19 10:14:27,632 - INFO - Scraping Undergraduate programs (Undergraduate)
+2025-05-19 10:14:27,633 - INFO - Loading program page: https://www.harvard.edu/programs/?degree_levels=undergraduate (Attempt 1)
+2025-05-19 10:15:08,026 - INFO - WebDriver closed.

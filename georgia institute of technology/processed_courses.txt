@@ -1,0 +1,889 @@
+Processed Courses:
+Row 2: Algorithms, Combinatorics, and Optimization (Ph.D.)
+  Discipline: Theoretical Computer Science
+  Area of Study: Combinatorial Optimization
+  Job Roles: Graph Algorithm Specialist, Cryptographic Researcher, Optimization Theorist, Computational Complexity Analyst, Algorithmic Consultant
+  Top Recruiters: Google Research, Microsoft Research, Amazon Science, IBM Watson, Palantir Technologies
+
+Row 3: Computational Science and Engineering (MS)
+  Discipline: Computational Science
+  Area of Study: Numerical Simulation
+  Job Roles: Finite Element Analyst, Computational Fluid Dynamicist, Simulation Software Developer, Data Assimilation Specialist, Parallel Computing Engineer
+  Top Recruiters: NVIDIA, Intel Labs, Boeing Research, Lockheed Martin, Oracle Cloud
+
+Row 4: Computational Science and Engineering (Ph.D.)
+  Discipline: Computational Science
+  Area of Study: Exascale Computing
+  Job Roles: Supercomputing Architect, Computational Physics Researcher, Advanced Simulation Lead, Algorithm Scaling Specialist, Research Professor
+  Top Recruiters: Sandia National Labs, Argonne National Lab, Apple AI, Meta AI, Adobe Research
+
+Row 5: Computer Science (MS)
+  Discipline: Computer Science
+  Area of Study: Systems Programming
+  Job Roles: Distributed Systems Engineer, Kernel Developer, Cloud Infrastructure Specialist, Software Framework Designer, DevOps Lead
+  Top Recruiters: Salesforce, Cisco Systems, Dell Technologies, Accenture, Deloitte Digital
+
+Row 6: Computer Science (Ph.D.)
+  Discipline: Computer Science
+  Area of Study: Theoretical Computing
+  Job Roles: Quantum Computing Researcher, Formal Methods Specialist, AI Theory Innovator, Systems Research Lead, Tenure-Track Professor
+  Top Recruiters: DeepMind, OpenAI, NVIDIA AI, Qualcomm Research, Samsung AI
+
+Row 7: Computer Science – Online Degree (MS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Research Design
+  Job Roles: Design Research Software Architect, Design Research AI Integration Specialist, Research Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 8: Cybersecurity (MS)
+  Discipline: Cybersecurity
+  Area of Study: Threat Intelligence
+  Job Roles: Intrusion Detection Specialist, Malware Reverse Engineer, Cyber Threat Hunter, Security Protocol Designer, Incident Response Lead
+  Top Recruiters: CrowdStrike, Mandiant, Palo Alto Networks, NortonLifeLock, Fortinet
+
+Row 9: Cybersecurity — Online Degree (MS)
+  Discipline: Cybersecurity
+  Area of Study: Cyber Defense Strategies Research Design
+  Job Roles: Design Research Penetration Tester, Design Research Security Operations Analyst, Research Threat Mitigation Specialist, Cyber Policy Advisor, Network Hardening Engineer
+  Top Recruiters: Check Point, FireEye, Symantec, Zscaler, Okta
+
+Row 10: Human-Centered Computing (Ph.D.)
+  Discipline: Human-Computer Interaction
+  Area of Study: Cognitive Interfaces
+  Job Roles: Human-AI Interaction Researcher, Accessibility Innovator, Cognitive Ergonomics Specialist, Social Computing Analyst, UX Research Professor
+  Top Recruiters: Adobe Research, Autodesk, SAP Labs, IDEO, frog Design
+
+Row 11: Human-Computer Interaction (MS)
+  Discipline: Human-Computer Interaction
+  Area of Study: Interaction Design
+  Job Roles: Gesture Interface Designer, Augmented Reality Developer, Usability Research Lead, Multimodal Interaction Specialist, UX Prototyping Expert
+  Top Recruiters: Airbnb, Uber Design, Dropbox, Figma, InVision
+
+Row 12: Machine Learning (Ph.D.)
+  Discipline: Machine Learning
+  Area of Study: Deep Learning Theory
+  Job Roles: Neural Network Theorist, Generative AI Researcher, Reinforcement Learning Specialist, AI Ethics Consultant, ML Research Lead
+  Top Recruiters: Tesla AI, Waymo, xAI, Databricks, H2O.ai
+
+Row 13: Architecture (M.Arch)
+  Discipline: Architecture
+  Area of Study: Bioclimatic Design
+  Job Roles: Sustainable Building Architect, Parametric Design Specialist, Urban Resilience Planner, Heritage Restoration Expert, 3D Visualization Lead
+  Top Recruiters: Gensler, SOM, Perkins&Will, HOK, Foster + Partners
+
+Row 14: Architecture (MS)
+  Discipline: Architecture
+  Area of Study: Digital Fabrication
+  Job Roles: Computational Design Specialist, Robotic Fabrication Engineer, Adaptive Reuse Designer, Smart Materials Consultant, Studio Innovator
+  Top Recruiters: Zaha Hadid Architects, BIG, NBBJ, Arup, Morphosis
+
+Row 15: Architecture (Ph.D.)
+  Discipline: Architecture
+  Area of Study: Generative Design
+  Job Roles: Algorithmic Design Researcher, Building Performance Analyst, Urban Computation Specialist, Design Technology Professor, BIM Innovation Lead
+  Top Recruiters: AECOM, Thornton Tomasetti, BuroHappold, KPF, DS+R
+
+Row 16: Building Construction (Ph.D.)
+  Discipline: Construction Management
+  Area of Study: Smart Construction
+  Job Roles: Construction Robotics Researcher, Digital Twin Specialist, Sustainable Construction Analyst, Modular Building Innovator, Construction Tech Professor
+  Top Recruiters: Turner Construction, Skanska, Bechtel, Gilbane, Clark Construction
+
+Row 17: Building Construction and Facility Management (MS)
+  Discipline: Construction Management
+  Area of Study: Facility Optimization
+  Job Roles: Smart Building Manager, Energy Efficiency Coordinator, Facility Automation Specialist, Lease Operations Analyst, Maintenance Systems Designer
+  Top Recruiters: CBRE, JLL, Cushman & Wakefield, Hines, Colliers
+
+Row 18: City and Regional Planning & Architecture – Dual Degree (M.Arch/MCRP)
+  Discipline: Architecture and Construction
+  Area of Study: Innovative Structures Research Design
+  Job Roles: Design Research Urban Systems Designer, Design Research Construction Tech Analyst, Research BIM Coordinator, Sustainable Materials Specialist, Project Innovation Lead
+  Top Recruiters: HOK, Arup, NBBJ, Gensler, SOM
+
+Row 19: City and Regional Planning & Civil Engineering – Dual Degree (MCRP/MSCE)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 20: City and Regional Planning & Law – Dual Degree (MCRP/JD)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Research Design
+  Job Roles: Design Research Community Policy Specialist, Design Research Urban Development Analyst, Research Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 21: City and Regional Planning & Public Policy – Dual Degree (MCRP/MSPP)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Research Design
+  Job Roles: Design Research Community Policy Specialist, Design Research Urban Development Analyst, Research Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 22: City and Regional Planning (MCRP)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Research
+  Job Roles: Research Community Policy Specialist, Research Urban Development Analyst, Research Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 23: City and Regional Planning (Ph.D.)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Research Design
+  Job Roles: Design Research Community Policy Specialist, Design Research Urban Development Analyst, Research Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 24: Geographic Information Science and Technology (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research Design
+  Job Roles: Design Research Research Investigator, Design Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 25: Global Development (MS)
+  Discipline: Global Studies
+  Area of Study: Global Specialization Research Design
+  Job Roles: Design Research Global Analyst, Design Research Global Consultant, Research Global Researcher, Global Coordinator, Global Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 26: Music Technology (MS)
+  Discipline: Music Studies
+  Area of Study: Music Specialization Research Design
+  Job Roles: Design Research Music Analyst, Design Research Music Consultant, Research Music Researcher, Music Coordinator, Music Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 27: Music Technology (Ph.D.)
+  Discipline: Music Studies
+  Area of Study: Music Specialization Research Design
+  Job Roles: Design Research Music Analyst, Design Research Music Consultant, Research Music Researcher, Music Coordinator, Music Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 28: Urban Analytics (MS)
+  Discipline: Urban Studies
+  Area of Study: Urban Specialization Research Design
+  Job Roles: Design Research Urban Analyst, Design Research Urban Consultant, Research Urban Researcher, Urban Coordinator, Urban Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 29: Aerospace Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 30: Aerospace Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 31: Aerospace Engineering – Online Degree (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 32: Applied Systems Engineering (PMASE)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 33: Biomedical Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions
+  Job Roles: Systems Integration Engineer, Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 34: Biomedical Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 35: Biomedical Innovation and Development (MBID)
+  Discipline: Biomedical Studies
+  Area of Study: Biomedical Specialization Research Design
+  Job Roles: Design Research Biomedical Analyst, Design Research Biomedical Consultant, Research Biomedical Researcher, Biomedical Coordinator, Biomedical Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 36: Chemical Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 37: Chemical Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 38: Civil Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 39: Civil Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 40: Electrical and Computer Engineering (MS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Design
+  Job Roles: Design Software Architect, Design AI Integration Specialist, Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 41: Electrical and Computer Engineering (Ph.D.)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Research Design
+  Job Roles: Design Research Software Architect, Design Research AI Integration Specialist, Research Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 42: Electrical and Computer Engineering – Online Degree (MS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Research Design
+  Job Roles: Design Research Software Architect, Design Research AI Integration Specialist, Research Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 43: Engineering Science and Mechanics (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 44: Engineering Science and Mechanics (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 45: Environmental Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 46: Environmental Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 47: Health Systems (MS)
+  Discipline: Health Studies
+  Area of Study: Health Specialization
+  Job Roles: Health Analyst, Health Consultant, Health Researcher, Health Coordinator, Health Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 48: Industrial Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions
+  Job Roles: Systems Integration Engineer, Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 49: Industrial Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 50: Materials Science and Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions
+  Job Roles: Systems Integration Engineer, Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 51: Materials Science and Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research
+  Job Roles: Research Systems Integration Engineer, Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 52: Mechanical Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 53: Mechanical Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 54: Medical Physics (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research
+  Job Roles: Research Investigator, Scientific Data Analyst, Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 55: Nuclear Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions
+  Job Roles: Systems Integration Engineer, Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 56: Nuclear Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Design
+  Job Roles: Design Systems Integration Engineer, Design Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 57: Nuclear Engineering – Medical Physics Option (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 58: Nuclear Engineering – Nuclear Enterprise Management Option (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 59: Operations Research (MS)
+  Discipline: Operations Studies
+  Area of Study: Operations Specialization
+  Job Roles: Operations Analyst, Operations Consultant, Operations Researcher, Operations Coordinator, Operations Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 60: Operations Research (Ph.D.)
+  Discipline: Operations Studies
+  Area of Study: Operations Specialization Research
+  Job Roles: Research Operations Analyst, Research Operations Consultant, Research Operations Researcher, Operations Coordinator, Operations Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 61: Operations Research – Online Degree (MS)
+  Discipline: Operations Studies
+  Area of Study: Operations Specialization Research Design
+  Job Roles: Design Research Operations Analyst, Design Research Operations Consultant, Research Operations Researcher, Operations Coordinator, Operations Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 62: Robotics (MS)
+  Discipline: Robotics Studies
+  Area of Study: Robotics Specialization Research Design
+  Job Roles: Design Research Robotics Analyst, Design Research Robotics Consultant, Research Robotics Researcher, Robotics Coordinator, Robotics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 63: Robotics (Ph.D.)
+  Discipline: Robotics Studies
+  Area of Study: Robotics Specialization Research Design
+  Job Roles: Design Research Robotics Analyst, Design Research Robotics Consultant, Research Robotics Researcher, Robotics Coordinator, Robotics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 64: Supply Chain Engineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Design
+  Job Roles: Design Systems Integration Engineer, Design Process Optimization Specialist, Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 65: Applied Physiology (Ph.D.)
+  Discipline: Applied Studies
+  Area of Study: Applied Specialization Research
+  Job Roles: Research Applied Analyst, Research Applied Consultant, Research Applied Researcher, Applied Coordinator, Applied Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 66: Bioengineering (MS)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 67: Bioengineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 68: Bioinformatics (MS)
+  Discipline: Bioinformatics Studies
+  Area of Study: Bioinformatics Specialization
+  Job Roles: Bioinformatics Analyst, Bioinformatics Consultant, Bioinformatics Researcher, Bioinformatics Coordinator, Bioinformatics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 69: Bioinformatics (Ph.D.)
+  Discipline: Bioinformatics Studies
+  Area of Study: Bioinformatics Specialization Research
+  Job Roles: Research Bioinformatics Analyst, Research Bioinformatics Consultant, Research Bioinformatics Researcher, Bioinformatics Coordinator, Bioinformatics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 70: Biology (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 71: Biology (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 72: Chemistry (MS)
+  Discipline: Chemistry Studies
+  Area of Study: Chemistry Specialization Research
+  Job Roles: Research Chemistry Analyst, Research Chemistry Consultant, Research Chemistry Researcher, Chemistry Coordinator, Chemistry Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 73: Chemistry (Ph.D.)
+  Discipline: Chemistry Studies
+  Area of Study: Chemistry Specialization Research
+  Job Roles: Research Chemistry Analyst, Research Chemistry Consultant, Research Chemistry Researcher, Chemistry Coordinator, Chemistry Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 74: Earth and Atmospheric Sciences (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Design
+  Job Roles: Design Research Investigator, Design Scientific Data Analyst, Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 75: Earth and Atmospheric Sciences (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 76: Mathematics (MS)
+  Discipline: Mathematics Studies
+  Area of Study: Mathematics Specialization
+  Job Roles: Mathematics Analyst, Mathematics Consultant, Mathematics Researcher, Mathematics Coordinator, Mathematics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 77: Mathematics (Ph.D.)
+  Discipline: Mathematics Studies
+  Area of Study: Mathematics Specialization Research
+  Job Roles: Research Mathematics Analyst, Research Mathematics Consultant, Research Mathematics Researcher, Mathematics Coordinator, Mathematics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 78: Ocean Science and Engineering (Ph.D.)
+  Discipline: Engineering
+  Area of Study: Applied Engineering Solutions Research Design
+  Job Roles: Design Research Systems Integration Engineer, Design Research Process Optimization Specialist, Research Engineering Project Lead, Technical Design Analyst, Innovation Engineer
+  Top Recruiters: Honeywell, Raytheon, Jacobs, Fluor, Parsons
+
+Row 79: Physics (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research Design
+  Job Roles: Design Research Research Investigator, Design Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 80: Physics (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 81: Psychology (MS)
+  Discipline: Psychology Studies
+  Area of Study: Psychology Specialization
+  Job Roles: Psychology Analyst, Psychology Consultant, Psychology Researcher, Psychology Coordinator, Psychology Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 82: Psychology (Ph.D.)
+  Discipline: Psychology Studies
+  Area of Study: Psychology Specialization Research
+  Job Roles: Research Psychology Analyst, Research Psychology Consultant, Research Psychology Researcher, Psychology Coordinator, Psychology Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 83: Quantitative Biosciences (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research Design
+  Job Roles: Design Research Research Investigator, Design Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 84: Statistics (MS)
+  Discipline: Statistics Studies
+  Area of Study: Statistics Specialization
+  Job Roles: Statistics Analyst, Statistics Consultant, Statistics Researcher, Statistics Coordinator, Statistics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 85: Applied Languages and Intercultural Studies (MS)
+  Discipline: Applied Studies
+  Area of Study: Applied Specialization Research Design
+  Job Roles: Design Research Applied Analyst, Design Research Applied Consultant, Research Applied Researcher, Applied Coordinator, Applied Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 86: Digital Media (MS)
+  Discipline: Communication Studies
+  Area of Study: Media Innovation Research Design
+  Job Roles: Design Research Digital Content Strategist, Design Research Media Production Specialist, Research Communication Analyst, Brand Storytelling Expert, Interactive Media Designer
+  Top Recruiters: Viacom, HBO, Spotify, BuzzFeed, Vox Media
+
+Row 87: Digital Media (Ph.D.)
+  Discipline: Communication Studies
+  Area of Study: Media Innovation Research Design
+  Job Roles: Design Research Digital Content Strategist, Design Research Media Production Specialist, Research Communication Analyst, Brand Storytelling Expert, Interactive Media Designer
+  Top Recruiters: Viacom, HBO, Spotify, BuzzFeed, Vox Media
+
+Row 88: Economics (MS)
+  Discipline: Business and Economics
+  Area of Study: Strategic Analysis Design
+  Job Roles: Design Market Strategy Analyst, Design Financial Modeling Specialist, Business Intelligence Consultant, Economic Advisor, Corporate Planner
+  Top Recruiters: JPMorgan, Goldman Sachs, Deloitte, EY, PwC
+
+Row 89: Economics (Ph.D.)
+  Discipline: Business and Economics
+  Area of Study: Strategic Analysis Research
+  Job Roles: Research Market Strategy Analyst, Research Financial Modeling Specialist, Research Business Intelligence Consultant, Economic Advisor, Corporate Planner
+  Top Recruiters: JPMorgan, Goldman Sachs, Deloitte, EY, PwC
+
+Row 90: Global Development (MS)
+  Discipline: Global Studies
+  Area of Study: Global Specialization Research Design
+  Job Roles: Design Research Global Analyst, Design Research Global Consultant, Research Global Researcher, Global Coordinator, Global Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 91: Global Media and Cultures (MS)
+  Discipline: Communication Studies
+  Area of Study: Media Innovation Design
+  Job Roles: Design Digital Content Strategist, Design Media Production Specialist, Communication Analyst, Brand Storytelling Expert, Interactive Media Designer
+  Top Recruiters: Viacom, HBO, Spotify, BuzzFeed, Vox Media
+
+Row 92: History and Sociology of Technology and Science (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 93: History and Sociology of Technology and Science (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research
+  Job Roles: Research Research Investigator, Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 94: International Affairs (MS)
+  Discipline: International Studies
+  Area of Study: International Specialization Design
+  Job Roles: Design International Analyst, Design International Consultant, International Researcher, International Coordinator, International Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 95: International Affairs, Science, and Technology (MS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research
+  Job Roles: Research Investigator, Scientific Data Analyst, Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 96: International Affairs, Science, and Technology (Ph.D.)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Research Design
+  Job Roles: Design Research Research Investigator, Design Research Scientific Data Analyst, Research Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 97: International Security (MS)
+  Discipline: Cybersecurity
+  Area of Study: Cyber Defense Strategies Research Design
+  Job Roles: Design Research Penetration Tester, Design Research Security Operations Analyst, Research Threat Mitigation Specialist, Cyber Policy Advisor, Network Hardening Engineer
+  Top Recruiters: Check Point, FireEye, Symantec, Zscaler, Okta
+
+Row 98: Public Policy (MS)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Design
+  Job Roles: Design Community Policy Specialist, Design Urban Development Analyst, Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 99: Public Policy (Ph.D.)
+  Discipline: Policy and Planning
+  Area of Study: Urban and Social Policy Research Design
+  Job Roles: Design Research Community Policy Specialist, Design Research Urban Development Analyst, Research Social Impact Researcher, Governance Consultant, Policy Implementation Lead
+  Top Recruiters: Urban Institute, RAND, ICF, Booz Allen, Abt Associates
+
+Row 100: Analytics (MS)
+  Discipline: Analytics Studies
+  Area of Study: Analytics Specialization Research Design
+  Job Roles: Design Research Analytics Analyst, Design Research Analytics Consultant, Research Analytics Researcher, Analytics Coordinator, Analytics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 101: Analytics — Online Degree (MS)
+  Discipline: Analytics Studies
+  Area of Study: Analytics Specialization Research Design
+  Job Roles: Design Research Analytics Analyst, Design Research Analytics Consultant, Research Analytics Researcher, Analytics Coordinator, Analytics Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 102: Business Administration (MBA)
+  Discipline: Business and Economics
+  Area of Study: Strategic Analysis Research Design
+  Job Roles: Design Research Market Strategy Analyst, Design Research Financial Modeling Specialist, Research Business Intelligence Consultant, Economic Advisor, Corporate Planner
+  Top Recruiters: JPMorgan, Goldman Sachs, Deloitte, EY, PwC
+
+Row 103: Business Administration - Global Business (MBA)
+  Discipline: Business and Economics
+  Area of Study: Strategic Analysis Research Design
+  Job Roles: Design Research Market Strategy Analyst, Design Research Financial Modeling Specialist, Research Business Intelligence Consultant, Economic Advisor, Corporate Planner
+  Top Recruiters: JPMorgan, Goldman Sachs, Deloitte, EY, PwC
+
+Row 104: Business Administration - Management of Technology (MBA)
+  Discipline: Business and Economics
+  Area of Study: Strategic Analysis Research Design
+  Job Roles: Design Research Market Strategy Analyst, Design Research Financial Modeling Specialist, Research Business Intelligence Consultant, Economic Advisor, Corporate Planner
+  Top Recruiters: JPMorgan, Goldman Sachs, Deloitte, EY, PwC
+
+Row 105: Management (MS)
+  Discipline: Management Studies
+  Area of Study: Management Specialization Research Design
+  Job Roles: Design Research Management Analyst, Design Research Management Consultant, Research Management Researcher, Management Coordinator, Management Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 106: Management (MS) - Online Degree
+  Discipline: Management Studies
+  Area of Study: Management Specialization Research Design
+  Job Roles: Design Research Management Analyst, Design Research Management Consultant, Research Management Researcher, Management Coordinator, Management Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 107: Management (Ph.D.)
+  Discipline: Management Studies
+  Area of Study: Management Specialization Research Design
+  Job Roles: Design Research Management Analyst, Design Research Management Consultant, Research Management Researcher, Management Coordinator, Management Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 108: Quantitative and Computational Finance (MS)
+  Discipline: Quantitative Studies
+  Area of Study: Quantitative Specialization
+  Job Roles: Quantitative Analyst, Quantitative Consultant, Quantitative Researcher, Quantitative Coordinator, Quantitative Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 109: Computational Media (BS)
+  Discipline: Communication Studies
+  Area of Study: Media Innovation Design
+  Job Roles: Design Digital Content Strategist, Design Media Production Specialist, Communication Analyst, Brand Storytelling Expert, Interactive Media Designer
+  Top Recruiters: Viacom, HBO, Spotify, BuzzFeed, Vox Media
+
+Row 110: Computer Engineering (BS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Design
+  Job Roles: Design Software Architect, Design AI Integration Specialist, Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 111: Computer Engineering (Dual BS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Design
+  Job Roles: Design Software Architect, Design AI Integration Specialist, Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 112: Computer Science (BS)
+  Discipline: Computer Science
+  Area of Study: Advanced Software Systems Research
+  Job Roles: Research Software Architect, Research AI Integration Specialist, Research Systems Optimization Engineer, Data Pipeline Developer, Tech Solutions Consultant
+  Top Recruiters: VMware, ServiceNow, Atlassian, Red Hat, Workday
+
+Row 113: Architecture (BS)
+  Discipline: Architecture and Construction
+  Area of Study: Innovative Structures Design
+  Job Roles: Design Urban Systems Designer, Design Construction Tech Analyst, BIM Coordinator, Sustainable Materials Specialist, Project Innovation Lead
+  Top Recruiters: HOK, Arup, NBBJ, Gensler, SOM
+
+Row 114: Construction Science and Management (BS)
+  Discipline: Natural Sciences
+  Area of Study: Experimental Research Design
+  Job Roles: Design Research Investigator, Design Scientific Data Analyst, Experimental Designer, Lab Operations Specialist, Applied Scientist
+  Top Recruiters: Merck, Gilead, NASA, 3M, Battelle
+
+Row 115: Industrial Design (BS)
+  Discipline: Industrial Studies
+  Area of Study: Industrial Specialization Design
+  Job Roles: Design Industrial Analyst, Design Industrial Consultant, Industrial Researcher, Industrial Coordinator, Industrial Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 116: Music Technology (BS)
+  Discipline: Music Studies
+  Area of Study: Music Specialization Research Design
+  Job Roles: Design Research Music Analyst, Design Research Music Consultant, Research Music Researcher, Music Coordinator, Music Specialist
+  Top Recruiters: Industry Leader A, Industry Leader B, Industry Leader C, Industry Leader D, Industry Leader E
+
+Row 117: Aerospace Engineering (BS)
+  Discipline: Aerospace Engineering
+  Area of Study: Flight Dynamics
+  Job Roles: Aerodynamicist, Satellite Systems Engineer, Propulsion Test Specialist, Avionics Integration Engineer, Orbital Mechanics Analyst
+  Top Recruiters: Boeing, Lockheed Martin, SpaceX, Northrop Grumman, Airbus
+
+Row 118: Biomedical Engineering (BS)
+  Discipline: Biomedical Engineering
+  Area of Study: Biomechanics
+  Job Roles: Prosthetics Designer, Medical Robotics Engineer, Tissue Scaffold Developer, Biomedical Imaging Specialist, Orthopedic Device Engineer
+  Top Recruiters: Medtronic, Stryker, Boston Scientific, GE Healthcare, Philips
+
+Row 119: Chemical and Biomolecular Engineering (BS)
+  Discipline: Chemical Engineering
+  Area of Study: Process Engineering
+  Job Roles: Bioreactor Designer, Polymer Process Engineer, Pharmaceutical Scale-Up Specialist, Catalysis Researcher, Biochemical Process Analyst
+  Top Recruiters: ExxonMobil, Dow, BASF, Pfizer, Amgen
+
+Row 120: Chemical and Biomolecular Engineering (BS) – Biotechnology Option
+  Discipline: Chemical Engineering
+  Area of Study: Process Engineering
+  Job Roles: Bioreactor Designer, Polymer Process Engineer, Pharmaceutical Scale-Up Specialist, Catalysis Researcher, Biochemical Process Analyst
+  Top Recruiters: ExxonMobil, Dow, BASF, Pfizer, Amgen
+
+Row 121: Civil Engineering (BS)
+  Discipline: Civil Engineering
+  Area of Study: Structural Engineering
+  Job Roles: Bridge Design Engineer, Seismic Retrofit Specialist, Geotechnical Analyst, Urban Infrastructure Designer, Coastal Protection Engineer
+  Top Recruiters: AECOM, Bechtel, Parsons, Kiewit, Fluor
+
+Row 122: Electrical Engineering (BS)
+  Discipline: Electrical Engineering
+  Area of Study: Embedded Systems
+  Job Roles: Microcontroller Programmer, Power Grid Engineer, RF Circuit Designer, IoT Device Developer, Signal Processing Specialist
+  Top Recruiters: Texas Instruments, GE, Siemens, Qualcomm, Intel
+
+Row 123: Environmental Engineering (BS)
+  Discipline: Environmental Engineering
+  Area of Study: Water Resource Management
+  Job Roles: Watershed Management Engineer, Air Quality Specialist, Remediation Project Lead, Waste Treatment Designer, Environmental Compliance Analyst
+  Top Recruiters: CH2M, Tetra Tech, Arcadis, ERM, Veolia
+
+Row 124: Industrial Engineering (BS)
+  Discipline: Industrial Engineering
+  Area of Study: Supply Chain Management
+  Job Roles: Logistics Network Designer, Lean Manufacturing Specialist, Inventory Optimization Analyst, Operations Research Consultant, Workflow Engineer
+  Top Recruiters: UPS, FedEx, Amazon Operations, GM, P&G
+
+Row 125: Materials Science and Engineering (BS)
+  Discipline: Materials Science
+  Area of Study: Advanced Materials
+  Job Roles: Semiconductor Materials Engineer, Biomaterials Developer, Nanocomposite Researcher, Alloy Design Specialist, Thin-Film Technologist
+  Top Recruiters: 3M, Corning, Saint-Gobain, Applied Materials, Dow Corning
+
+Row 126: Mechanical Engineering (BS)
+  Discipline: Mechanical Engineering
+  Area of Study: Mechatronics
+  Job Roles: Autonomous Vehicle Engineer, HVAC Systems Designer, Precision Machinery Developer, Dynamics Analyst, Robotic Arm Programmer
+  Top Recruiters: Ford, Caterpillar, John Deere, Honeywell, General Dynamics
+
+Row 127: Nuclear and Radiological Engineering (BS)
+  Discipline: Nuclear Engineering
+  Area of Study: Reactor Physics
+  Job Roles: Nuclear Fuel Cycle Engineer, Radiation Shielding Designer, Reactor Core Analyst, Fusion Research Specialist, Radiological Safety Engineer
+  Top Recruiters: Westinghouse, Duke Energy, Exelon, Southern Co., GE Hitachi
+
+Row 128: Applied Physics (BS)
+  Discipline: Physics
+  Area of Study: Optoelectronics
+  Job Roles: Laser Systems Engineer, Photonics Device Developer, Quantum Sensor Specialist, Optical Metrology Analyst, Semiconductor Physicist
+  Top Recruiters: Keysight, L3Harris, Raytheon, NI, KLA
+
+Row 129: Atmospheric and Oceanic Sciences (BS)
+  Discipline: Earth Sciences
+  Area of Study: Meteorological Modeling
+  Job Roles: Storm Prediction Analyst, Ocean Current Modeler, Climate Impact Researcher, Atmospheric Chemist, Weather Satellite Specialist
+  Top Recruiters: NOAA, Weather Channel, AccuWeather, NASA, Vaisala
+
+Row 130: Biochemistry (BS)
+  Discipline: Biochemistry
+  Area of Study: Protein Engineering
+  Job Roles: Enzyme Design Specialist, Drug Metabolism Researcher, Proteomics Analyst, Biocatalyst Developer, Molecular Diagnostician
+  Top Recruiters: Abbott, Eli Lilly, Roche, Novartis, Thermo Fisher
+
+Row 131: Biology (BS)
+  Discipline: Biology
+  Area of Study: Genomics
+  Job Roles: Genetic Sequence Analyst, Conservation Biologist, Synthetic Biology Developer, Microbiome Researcher, Ecological Modeler
+  Top Recruiters: Regeneron, Genentech, Syngenta, Monsanto, WCS
+
+Row 132: Chemistry (BS)
+  Discipline: Chemistry
+  Area of Study: Organic Synthesis
+  Job Roles: Medicinal Chemist, Polymer Synthesis Specialist, Chemical Kinetics Researcher, Spectroscopist, Formulation Chemist
+  Top Recruiters: BASF, Chemours, Eastman, Lubrizol, Celanese
+
+Row 133: Earth and Atmospheric Sciences (BS)
+  Discipline: Earth Sciences
+  Area of Study: Geophysics
+  Job Roles: Seismic Data Analyst, Volcanology Researcher, Paleoclimate Scientist, Geophysical Modeler, Hydrological Analyst
+  Top Recruiters: USGS, Schlumberger, Chevron, BP, Weather Underground
+
+Row 134: Environmental Science (BS)
+  Discipline: Environmental Science
+  Area of Study: Biodiversity Conservation
+  Job Roles: Wildlife Habitat Specialist, Ecological Restoration Planner, Environmental Impact Assessor, Conservation Policy Analyst, Wetland Ecologist
+  Top Recruiters: EPA, WWF, Nature Conservancy, Ecolab, Greenpeace
+
+Row 135: Mathematics (BS)
+  Discipline: Mathematics
+  Area of Study: Cryptography
+  Job Roles: Cryptographic Algorithm Designer, Statistical Modeler, Risk Quantification Analyst, Topology Researcher, Actuarial Mathematician
+  Top Recruiters: Goldman Sachs, Morgan Stanley, Allstate, Liberty Mutual, NSA
+
+Row 136: Neuroscience (BS)
+  Discipline: Neuroscience
+  Area of Study: Neural Circuits
+  Job Roles: Brain Mapping Specialist, Neuroimaging Analyst, Neuromodulation Researcher, Cognitive Enhancement Developer, Neuropharmacologist
+  Top Recruiters: Allen Institute, BrainGate, UCB Pharma, NeuroPace, Neuroscience Institute
+
+Row 137: Physics (BS)
+  Discipline: Physics
+  Area of Study: Particle Physics
+  Job Roles: High-Energy Physicist, Cosmology Researcher, Quantum Field Theorist, Accelerator Scientist, Astrophysics Data Analyst
+  Top Recruiters: CERN, Fermilab, STSCI, Los Alamos, Brookhaven
+
+Row 138: Psychology (BS)
+  Discipline: Psychology
+  Area of Study: Cognitive Psychology
+  Job Roles: Behavioral Experiment Designer, Neuropsychology Researcher, Human Factors Consultant, Perception Analyst, Organizational Behavior Specialist
+  Top Recruiters: Mayo Clinic, Kaiser Permanente, Gallup, Pearson, APA
+
+Row 139: Solid Earth and Planetary Sciences (BS)
+  Discipline: Earth Sciences
+  Area of Study: Astrogeology
+  Job Roles: Planetary Surface Analyst, Meteorite Researcher, Geophysical Explorer, Exoplanet Geoscientist, Lunar Mission Planner
+  Top Recruiters: NASA JPL, ESA, PSI, ExxonMobil, ConocoPhillips
+
+Row 140: Applied Language and Intercultural Studies (BS)
+  Discipline: Linguistics
+  Area of Study: Cross-Cultural Communication
+  Job Roles: Multilingual Negotiator, Cultural Adaptation Specialist, Localization Manager, Diplomatic Translator, Intercultural Trainer
+  Top Recruiters: Berlitz, Lionbridge, SDL, Google Translate, Duolingo
+
+Row 141: Economics (BS)
+  Discipline: Economics
+  Area of Study: Econometrics
+  Job Roles: Economic Forecaster, Fiscal Policy Analyst, Market Trend Researcher, Quantitative Economist, Trade Impact Assessor
+  Top Recruiters: Federal Reserve, World Bank, IMF, McKinsey, BCG
+
+Row 142: Economics and International Affairs (BS)
+  Discipline: Economics
+  Area of Study: Geopolitical Economics
+  Job Roles: Trade Agreement Analyst, Global Economic Strategist, International Development Economist, Sanctions Policy Specialist, Economic Diplomat
+  Top Recruiters: WTO, OECD, UN, EY, PwC
+
+Row 143: Global Economics and Modern Languages (BS)
+  Discipline: Economics
+  Area of Study: Multilingual Trade
+  Job Roles: Cross-Border Trade Specialist, Multilingual Market Analyst, Global Investment Consultant, Cultural Trade Negotiator, Export Policy Advisor
+  Top Recruiters: HSBC, Citibank, UBS, Standard Chartered, Deutsche Bank
+
+Row 144: History, Technology, and Society (BS)
+  Discipline: History
+  Area of Study: Technological Evolution
+  Job Roles: Tech Policy Historian, Innovation Archivist, Socio-Technical Analyst, Museum Curator, Digital Heritage Specialist
+  Top Recruiters: Smithsonian, National Archives, History Channel, Getty, MSI
+
+Row 145: International Affairs (BS)
+  Discipline: International Relations
+  Area of Study: Global Security
+  Job Roles: Conflict Resolution Specialist, Intelligence Policy Analyst, Humanitarian Aid Coordinator, Geopolitical Strategist, Embassy Analyst
+  Top Recruiters: State Department, USAID, Amnesty, Red Cross, CSIS
+
+Row 146: International Affairs and Modern Languages (BS)
+  Discipline: International Relations
+  Area of Study: Diplomatic Communication
+  Job Roles: Multilingual Policy Negotiator, Cultural Diplomacy Specialist, International Protocol Officer, Global Liaison, Language Intelligence Analyst
+  Top Recruiters: UNICEF, UNESCO, Interpol, Foreign Service, MSF
+
+Row 147: Literature, Media, and Communication (BS)
+  Discipline: Communication
+  Area of Study: Digital Storytelling
+  Job Roles: Transmedia Producer, Narrative Designer, Social Media Strategist, Immersive Content Creator, Cultural Communication Analyst
+  Top Recruiters: CNN, BBC, Disney, Netflix, WarnerMedia
+
+Row 148: Public Policy (BS)
+  Discipline: Public Policy
+  Area of Study: Policy Innovation
+  Job Roles: Regulatory Reform Analyst, Social Policy Designer, Nonprofit Impact Strategist, Urban Policy Advisor, Legislative Researcher
+  Top Recruiters: GAO, CRS, Aspen Institute, Pew, Abt Associates
+
+Row 149: Business Administration (BS)
+  Discipline: Business
+  Area of Study: Corporate Strategy
+  Job Roles: Strategic Growth Analyst, Merger Consultant, Innovation Manager, Competitive Intelligence Specialist, Operations Strategist
+  Top Recruiters: Bain, Accenture, KPMG, Grant Thornton, Oliver Wyman
+

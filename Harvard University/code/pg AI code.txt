@@ -1,0 +1,231 @@
+import pandas as pd
+import os
+import logging
+import re
+
+# Set up logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+# Input and output paths
+input_path = r"D:\python\Harvard University\harvard_pg_courses.csv"
+output_path = r"D:\python\Harvard University\harvard_pg_courses_enhanced.csv"
+
+# Verify input file exists
+if not os.path.exists(input_path):
+    logging.error(f"Input file {input_path} not found")
+    raise FileNotFoundError(f"Input file {input_path} not found")
+
+# Read input CSV
+try:
+    df = pd.read_csv(input_path)
+    logging.info(f"Successfully read {input_path} with {len(df)} rows")
+except Exception as e:
+    logging.error(f"Failed to read {input_path}: {str(e)}")
+    raise
+
+# Define the 21 columns in the specified order
+columns = [
+    "Country", "Course Name", "Course Level", "University", "QS UNIVERSITY RANKING",
+    "OVERVIEW", "INTAKES", "Course Duration", "APPLICATION DEADLINE", "ELIGIBILITY REQUIREMENT",
+    "TUITION FEE", "TEST REQUIREMENTS", "Discipline", "Area of Study", "OVERALL REQUIRED SCORE",
+    "APPLICATION REQUIREMENTS", "JOB ROLE GUARANTEED", "TOP RECRUITERS", "SCHOLARSHIPS",
+    "Type of Scholarship", "Other Funding"
+]
+
+# Initialize new DataFrame
+enhanced_df = pd.DataFrame(columns=columns)
+
+# Tuition fee mapping
+tuition_fees = {
+    "GSAS": {"degrees": ["M.A.", "A.M.", "M.S.", "S.M.", "Ph.D."], "fields": ["Math", "Physics", "Biology", "Statistics"], "fee": "$57,328"},
+    "SEAS_ME": {"degrees": ["M.E."], "fields": ["Computer Science", "Engineering"], "fee": "$65,536 / $32,768"},
+    "SEAS_SM": {"degrees": ["S.M."], "fields": ["Computer Science", "AI", "Machine Learning", "Software Engineering"], "fee": "$65,536"},
+    "SEAS_DS": {"degrees": ["M.S.", "S.M."], "fields": ["Data Science", "Analytics"], "fee": "$65,536"}
+}
+
+# Course duration mapping
+duration_mapping = {
+    "M.A.": "1–2 years", "A.M.": "1–2 years", "M.S.": "1–2 years", "S.M.": "1–2 years",
+    "M.E.": "2 years", "MBA": "2 years", "LLM": "1 year", "MPA": "2 years", "MPP": "2 years",
+    "Ed.M": "1 year", "MDes": "2–3.5 years", "MUP": "2–3.5 years", "Ph.D.": "5–7 years",
+    "EdD": "5–6 years", "DBA": "5 years", "MD": "4 years", "DMD": "4 years", "MPH": "1–2 years",
+    "DrPH": "3–4 years", "JD": "3 years", "A.L.M.": "1–2 years"
+}
+
+# AI-inferred mappings for Discipline, Area of Study, Job Role, Recruiters
+course_mappings = {
+    "African and African American Studies": {
+        "Discipline": "African Studies",
+        "Area of Study": "Cultural Studies",
+        "Job Role": "Cultural Historian, Policy Analyst",
+        "Recruiters": "UN Agencies, Smithsonian, NGOs"
+    },
+    "American Studies": {
+        "Discipline": "American Studies",
+        "Area of Study": "Cultural History",
+        "Job Role": "Historian, Museum Curator",
+        "Recruiters": "National Archives, Museums, Academic Institutions"
+    },
+    "Anthropology": {
+        "Discipline": "Anthropology",
+        "Area of Study": "Social Anthropology",
+        "Job Role": "Anthropologist, Researcher",
+        "Recruiters": "UNESCO, National Geographic, Academic Institutions"
+    },
+    "Applied Computation": {
+        "Discipline": "Applied Computation",
+        "Area of Study": "Computational Science",
+        "Job Role": "Data Scientist, Computational Engineer",
+        "Recruiters": "Google, Microsoft, Research Labs"
+    },
+    "Applied Mathematics": {
+        "Discipline": "Applied Mathematics",
+        "Area of Study": "Mathematical Modeling",
+        "Job Role": "Quantitative Analyst, Researcher",
+        "Recruiters": "Financial Firms, Academic Institutions"
+    },
+    "Applied Physics": {
+        "Discipline": "Applied Physics",
+        "Area of Study": "Physics",
+        "Job Role": "Physicist, Research Scientist",
+        "Recruiters": "NASA, Tech Companies"
+    },
+    "Architecture": {
+        "Discipline": "Architecture",
+        "Area of Study": "Architectural Design",
+        "Job Role": "Architect, Urban Planner",
+        "Recruiters": "Architectural Firms, Government Agencies"
+    },
+    "Bioengineering": {
+        "Discipline": "Bioengineering",
+        "Area of Study": "Biomedical Engineering",
+        "Job Role": "Biomedical Engineer, Researcher",
+        "Recruiters": "Medtronic, Pfizer, Research Labs"
+    },
+    "Business Administration": {
+        "Discipline": "Business Administration",
+        "Area of Study": "Management",
+        "Job Role": "Business Consultant, Executive Manager",
+        "Recruiters": "McKinsey, Goldman Sachs, Fortune 500 Companies"
+    },
+    "Computer Science": {
+        "Discipline": "Computer Science",
+        "Area of Study": "Software Engineering",
+        "Job Role": "Software Engineer, AI Researcher",
+        "Recruiters": "Google, Microsoft, Amazon"
+    },
+    "Data Science": {
+        "Discipline": "Data Science",
+        "Area of Study": "Analytics",
+        "Job Role": "Data Scientist, Machine Learning Engineer",
+        "Recruiters": "Facebook, IBM, Consulting Firms"
+    },
+    "Dental Medicine": {
+        "Discipline": "Dental Science",
+        "Area of Study": "Dentistry",
+        "Job Role": "Dentist, Oral Surgeon",
+        "Recruiters": "Private Clinics, Hospitals"
+    },
+    "Design": {
+        "Discipline": "Design",
+        "Area of Study": "Design Studies",
+        "Job Role": "Designer, Urban Planner",
+        "Recruiters": "Design Firms, Government Agencies"
+    },
+    "Education": {
+        "Discipline": "Education Leadership",
+        "Area of Study": "Educational Policy",
+        "Job Role": "Education Administrator, Policy Analyst",
+        "Recruiters": "School Districts, NGOs, Government"
+    },
+    "Law": {
+        "Discipline": "Law",
+        "Area of Study": "Legal Studies",
+        "Job Role": "Lawyer, Judge",
+        "Recruiters": "Law Firms, Government Agencies"
+    },
+    "Public Health": {
+        "Discipline": "Public Health",
+        "Area of Study": "Epidemiology",
+        "Job Role": "Public Health Specialist, Epidemiologist",
+        "Recruiters": "WHO, CDC, NGOs"
+    }
+}
+
+# Process each row
+for _, row in df.iterrows():
+    course_name = row["Course Name"]
+    overview = row["Overview"]
+    
+    # Extract base course name and degree (e.g., "Anthropology, M.A." -> "Anthropology", "M.A.")
+    match = re.match(r"(.+),\s*([A-Za-z0-9./]+)", course_name)
+    if match:
+        base_course = match.group(1).strip()
+        degree = match.group(2).strip()
+    else:
+        base_course = course_name
+        degree = "Unknown"
+    
+    # Map tuition fee
+    tuition_fee = "Unknown"
+    for school, details in tuition_fees.items():
+        if degree in details["degrees"]:
+            if school == "GSAS" and any(field in base_course.lower() for field in details["fields"]):
+                tuition_fee = details["fee"]
+            elif school in ["SEAS_ME", "SEAS_SM", "SEAS_DS"] and any(field in base_course.lower() for field in details["fields"]):
+                tuition_fee = details["fee"]
+            elif school == "GSAS":  # Fallback for GSAS degrees
+                tuition_fee = details["fee"]
+    
+    # Map course duration
+    course_duration = duration_mapping.get(degree, "1–2 years")  # Default to 1–2 years for unmapped degrees
+    
+    # Map discipline and area of study
+    discipline = "Unknown"
+    area_of_study = "Unknown"
+    job_role = "Unknown"
+    recruiters = "Unknown"
+    for course_key, mapping in course_mappings.items():
+        if course_key.lower() in base_course.lower():
+            discipline = mapping["Discipline"]
+            area_of_study = mapping["Area of Study"]
+            job_role = mapping["Job Role"]
+            recruiters = mapping["Recruiters"]
+            break
+    
+    # Create new row
+    new_row = {
+        "Country": "US",
+        "Course Name": course_name,
+        "Course Level": "Post Graduate",
+        "University": "Harvard University",
+        "QS UNIVERSITY RANKING": "4",
+        "OVERVIEW": overview,
+        "INTAKES": "Fall",
+        "Course Duration": course_duration,
+        "APPLICATION DEADLINE": "November 1-January 1",
+        "ELIGIBILITY REQUIREMENT": "- 4-year bachelor's degree (Indian or U.S. equivalent)\n- Must complete 1–3 Harvard Extension courses with required grades before applying",
+        "TUITION FEE": tuition_fee,
+        "TEST REQUIREMENTS": "English proficiency tests (e.g., TOEFL, IELTS) optional",
+        "Discipline": discipline,
+        "Area of Study": area_of_study,
+        "OVERALL REQUIRED SCORE": "Minimum B (3.0 GPA) or higher in designated admission courses",
+        "APPLICATION REQUIREMENTS": "- Online Application\n- Official Transcripts\n- Completion of prerequisite HES courses\n- SOP/CV if needed\n- Application Fee",
+        "JOB ROLE GUARANTEED": job_role,
+        "TOP RECRUITERS": recruiters,
+        "SCHOLARSHIPS": "https://goglobal.asu.edu/scholarship-search, https://college.harvard.edu/financial-aid",
+        "Type of Scholarship": "",
+        "Other Funding": ""
+    }
+    
+    # Append to DataFrame
+    enhanced_df = pd.concat([enhanced_df, pd.DataFrame([new_row])], ignore_index=True)
+
+# Save to output CSV
+try:
+    enhanced_df.to_csv(output_path, index=False)
+    logging.info(f"Enhanced data saved to {output_path} with {len(enhanced_df)} rows")
+    print(f"Enhanced data saved to {output_path} with {len(enhanced_df)} rows")
+except Exception as e:
+    logging.error(f"Failed to save {output_path}: {str(e)}")
+    raise

@@ -1,0 +1,143 @@
+2025-05-28 08:26:21,567 - INFO - Script started
+2025-05-28 08:26:21,567 - INFO - Starting program scraping
+2025-05-28 08:26:21,568 - INFO - Fetching URL: https://grad.uchicago.edu/admissions/programs/
+2025-05-28 08:26:21,569 - DEBUG - Starting new HTTPS connection (1): grad.uchicago.edu:443
+2025-05-28 08:26:21,929 - DEBUG - https://grad.uchicago.edu:443 "GET /admissions/programs/ HTTP/1.1" 200 397633
+2025-05-28 08:26:22,008 - INFO - Successfully fetched https://grad.uchicago.edu/admissions/programs/
+2025-05-28 08:26:22,194 - INFO - Found 100 program divs
+2025-05-28 08:26:22,195 - INFO - Processing program: Accounting
+2025-05-28 08:26:22,195 - INFO - Extracting overview from: https://www.chicagobooth.edu/mba
+2025-05-28 08:26:22,198 - INFO - Fetching URL: https://www.chicagobooth.edu/mba
+2025-05-28 08:26:22,199 - DEBUG - Starting new HTTPS connection (1): www.chicagobooth.edu:443
+2025-05-28 08:26:23,076 - DEBUG - https://www.chicagobooth.edu:443 "GET /mba HTTP/1.1" 200 38437
+2025-05-28 08:26:23,327 - INFO - Successfully fetched https://www.chicagobooth.edu/mba
+2025-05-28 08:26:23,406 - INFO - Found overview in container: Confirm My Selections...
+2025-05-28 08:26:23,406 - INFO - Added Master's course: Accounting, Master of Business Administration
+2025-05-28 08:26:24,407 - INFO - Extracting overview from: https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:24,407 - INFO - Fetching URL: https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:24,409 - DEBUG - Starting new HTTPS connection (1): www.chicagobooth.edu:443
+2025-05-28 08:26:25,215 - DEBUG - https://www.chicagobooth.edu:443 "GET /programs/phd HTTP/1.1" 301 228443
+2025-05-28 08:26:27,961 - DEBUG - https://www.chicagobooth.edu:443 "GET /phd HTTP/1.1" 200 34061
+2025-05-28 08:26:28,017 - INFO - Successfully fetched https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:28,079 - INFO - Found overview in container: Confirm My Selections...
+2025-05-28 08:26:28,080 - INFO - Added PhD course: Accounting, Ph.D.
+2025-05-28 08:26:29,080 - INFO - Processing program: Anthropology
+2025-05-28 08:26:29,081 - INFO - Extracting overview from: https://mapss.uchicago.edu
+2025-05-28 08:26:29,082 - INFO - Fetching URL: https://mapss.uchicago.edu
+2025-05-28 08:26:29,084 - DEBUG - Starting new HTTPS connection (1): mapss.uchicago.edu:443
+2025-05-28 08:26:29,174 - DEBUG - https://mapss.uchicago.edu:443 "GET / HTTP/1.1" 200 10218
+2025-05-28 08:26:29,175 - INFO - Successfully fetched https://mapss.uchicago.edu
+2025-05-28 08:26:29,189 - INFO - Found overview in container: Follow us on social for information about upcoming...
+2025-05-28 08:26:29,189 - INFO - Added Master's course: Anthropology, Master of Arts Program in the Social Sciences
+2025-05-28 08:26:30,190 - INFO - Extracting overview from: https://anthropology.uchicago.edu
+2025-05-28 08:26:30,190 - INFO - Fetching URL: https://anthropology.uchicago.edu
+2025-05-28 08:26:30,191 - DEBUG - Starting new HTTPS connection (1): anthropology.uchicago.edu:443
+2025-05-28 08:26:30,299 - DEBUG - https://anthropology.uchicago.edu:443 "GET / HTTP/1.1" 200 10573
+2025-05-28 08:26:30,301 - INFO - Successfully fetched https://anthropology.uchicago.edu
+2025-05-28 08:26:30,316 - INFO - Found overview in container: Sanghamitra Das recently published “Sensing Climat...
+2025-05-28 08:26:30,316 - INFO - Added PhD course: Anthropology, Ph.D.
+2025-05-28 08:26:31,316 - INFO - Processing program: Anthropology and Sociology of Religion
+2025-05-28 08:26:31,317 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:31,317 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:31,319 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:31,425 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/MAprogram HTTP/1.1" 301 402
+2025-05-28 08:26:31,457 - DEBUG - https://divinity.uchicago.edu:443 "GET /MAprogram HTTP/1.1" 200 9238
+2025-05-28 08:26:31,459 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:31,472 - WARNING - No overview found at https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:31,472 - INFO - Added Master's course: Anthropology and Sociology of Religion, Master of Arts
+2025-05-28 08:26:32,473 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:32,473 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:32,476 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:32,561 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/AMRSprogram HTTP/1.1" 301 410
+2025-05-28 08:26:32,587 - DEBUG - https://divinity.uchicago.edu:443 "GET /AMRSprogram HTTP/1.1" 200 9126
+2025-05-28 08:26:32,588 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:32,596 - INFO - Found overview in container: It is an ideal program for professionals looking t...
+2025-05-28 08:26:32,596 - INFO - Added Master's course: Anthropology and Sociology of Religion, Master of Arts in Religious Studies
+2025-05-28 08:26:33,597 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:33,597 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:33,598 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:33,662 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/PhDprogram HTTP/1.1" 301 406
+2025-05-28 08:26:33,684 - DEBUG - https://divinity.uchicago.edu:443 "GET /PhDprogram HTTP/1.1" 200 9264
+2025-05-28 08:26:33,685 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:33,695 - INFO - Found overview in container: Doctoral students conduct original and advanced re...
+2025-05-28 08:26:33,695 - INFO - Added PhD course: Anthropology and Sociology of Religion, Ph.D.
+2025-05-28 08:26:34,696 - INFO - Processing program: Applied Data Science
+2025-05-28 08:26:34,696 - INFO - Extracting overview from: https://grahamschool.uchicago.edu/academic-programs/masters-degrees/analytics
+2025-05-28 08:26:34,697 - INFO - Fetching URL: https://grahamschool.uchicago.edu/academic-programs/masters-degrees/analytics
+2025-05-28 08:26:34,699 - DEBUG - Starting new HTTPS connection (1): grahamschool.uchicago.edu:443
+2025-05-28 08:26:35,734 - DEBUG - https://grahamschool.uchicago.edu:443 "GET /academic-programs/masters-degrees/analytics HTTP/1.1" 302 212
+2025-05-28 08:26:35,735 - DEBUG - Starting new HTTPS connection (1): graham.uchicago.edu:443
+2025-05-28 08:26:37,586 - DEBUG - https://graham.uchicago.edu:443 "GET / HTTP/1.1" 200 None
+2025-05-28 08:26:37,702 - INFO - Successfully fetched https://grahamschool.uchicago.edu/academic-programs/masters-degrees/analytics
+2025-05-28 08:26:37,900 - INFO - Found overview in container: Join a community of eminent scholars and intellect...
+2025-05-28 08:26:37,901 - INFO - Added Master's course: Applied Data Science, Master of Science
+2025-05-28 08:26:38,902 - INFO - Processing program: Art History
+2025-05-28 08:26:38,902 - INFO - Extracting overview from: https://maph.uchicago.edu
+2025-05-28 08:26:38,903 - INFO - Fetching URL: https://maph.uchicago.edu
+2025-05-28 08:26:38,904 - DEBUG - Starting new HTTPS connection (1): maph.uchicago.edu:443
+2025-05-28 08:26:39,714 - DEBUG - https://maph.uchicago.edu:443 "GET / HTTP/1.1" 200 6591
+2025-05-28 08:26:39,714 - INFO - Successfully fetched https://maph.uchicago.edu
+2025-05-28 08:26:39,721 - INFO - Found overview in container: The Master of Arts Program in the Humanities(MAPH)...
+2025-05-28 08:26:39,721 - INFO - Added Master's course: Art History, Master of Arts Program in the Humanities
+2025-05-28 08:26:40,721 - INFO - Extracting overview from: https://arthistory.uchicago.edu/
+2025-05-28 08:26:40,722 - INFO - Fetching URL: https://arthistory.uchicago.edu/
+2025-05-28 08:26:40,723 - DEBUG - Starting new HTTPS connection (1): arthistory.uchicago.edu:443
+2025-05-28 08:26:41,567 - DEBUG - https://arthistory.uchicago.edu:443 "GET / HTTP/1.1" 200 7813
+2025-05-28 08:26:41,567 - INFO - Successfully fetched https://arthistory.uchicago.edu/
+2025-05-28 08:26:41,577 - INFO - Found overview in container: For more than a century, art historians at the Uni...
+2025-05-28 08:26:41,577 - INFO - Added PhD course: Art History, Ph.D.
+2025-05-28 08:26:42,578 - INFO - Processing program: Astronomy and Astrophysics
+2025-05-28 08:26:42,578 - INFO - Extracting overview from: https://astro.uchicago.edu/index.php
+2025-05-28 08:26:42,578 - INFO - Fetching URL: https://astro.uchicago.edu/index.php
+2025-05-28 08:26:42,580 - DEBUG - Starting new HTTPS connection (1): astro.uchicago.edu:443
+2025-05-28 08:26:43,332 - DEBUG - https://astro.uchicago.edu:443 "GET /index.php HTTP/1.1" 301 242
+2025-05-28 08:26:43,333 - DEBUG - Starting new HTTPS connection (1): astrophysics.uchicago.edu:443
+2025-05-28 08:26:44,322 - DEBUG - https://astrophysics.uchicago.edu:443 "GET / HTTP/1.1" 200 5907
+2025-05-28 08:26:44,322 - INFO - Successfully fetched https://astro.uchicago.edu/index.php
+2025-05-28 08:26:44,331 - WARNING - No overview found at https://astro.uchicago.edu/index.php
+2025-05-28 08:26:44,331 - INFO - Added PhD course: Astronomy and Astrophysics, Ph.D.
+2025-05-28 08:26:45,332 - INFO - Processing program: Behavioral Science
+2025-05-28 08:26:45,332 - INFO - Extracting overview from: https://www.chicagobooth.edu/mba
+2025-05-28 08:26:45,332 - INFO - Fetching URL: https://www.chicagobooth.edu/mba
+2025-05-28 08:26:45,334 - DEBUG - Starting new HTTPS connection (1): www.chicagobooth.edu:443
+2025-05-28 08:26:46,167 - DEBUG - https://www.chicagobooth.edu:443 "GET /mba HTTP/1.1" 200 38440
+2025-05-28 08:26:46,412 - INFO - Successfully fetched https://www.chicagobooth.edu/mba
+2025-05-28 08:26:46,509 - INFO - Found overview in container: Confirm My Selections...
+2025-05-28 08:26:46,510 - INFO - Added Master's course: Behavioral Science, Master of Business Administration
+2025-05-28 08:26:47,510 - INFO - Extracting overview from: https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:47,511 - INFO - Fetching URL: https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:47,513 - DEBUG - Starting new HTTPS connection (1): www.chicagobooth.edu:443
+2025-05-28 08:26:48,387 - DEBUG - https://www.chicagobooth.edu:443 "GET /programs/phd HTTP/1.1" 301 228443
+2025-05-28 08:26:52,201 - DEBUG - https://www.chicagobooth.edu:443 "GET /phd HTTP/1.1" 200 34061
+2025-05-28 08:26:52,453 - INFO - Successfully fetched https://www.chicagobooth.edu/programs/phd
+2025-05-28 08:26:52,495 - INFO - Found overview in container: Confirm My Selections...
+2025-05-28 08:26:52,495 - INFO - Added PhD course: Behavioral Science, Ph.D.
+2025-05-28 08:26:53,496 - INFO - Processing program: Bible (Hebrew Bible, New Testament)
+2025-05-28 08:26:53,497 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:53,497 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:53,498 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:53,569 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/MAprogram HTTP/1.1" 301 402
+2025-05-28 08:26:53,590 - DEBUG - https://divinity.uchicago.edu:443 "GET /MAprogram HTTP/1.1" 200 9238
+2025-05-28 08:26:53,591 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:53,605 - WARNING - No overview found at https://divinity.uchicago.edu/admissions/MAprogram
+2025-05-28 08:26:53,605 - INFO - Added Master's course: Bible (Hebrew Bible, New Testament), Master of Arts
+2025-05-28 08:26:54,605 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:54,606 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:54,607 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:54,730 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/AMRSprogram HTTP/1.1" 301 410
+2025-05-28 08:26:54,767 - DEBUG - https://divinity.uchicago.edu:443 "GET /AMRSprogram HTTP/1.1" 200 9126
+2025-05-28 08:26:54,768 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/AMRSprogram
+2025-05-28 08:26:54,779 - INFO - Found overview in container: It is an ideal program for professionals looking t...
+2025-05-28 08:26:54,779 - INFO - Added Master's course: Bible (Hebrew Bible, New Testament), Master of Arts in Religious Studies
+2025-05-28 08:26:55,780 - INFO - Extracting overview from: https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:55,780 - INFO - Fetching URL: https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:55,782 - DEBUG - Starting new HTTPS connection (1): divinity.uchicago.edu:443
+2025-05-28 08:26:55,863 - DEBUG - https://divinity.uchicago.edu:443 "GET /admissions/PhDprogram HTTP/1.1" 301 406
+2025-05-28 08:26:55,893 - DEBUG - https://divinity.uchicago.edu:443 "GET /PhDprogram HTTP/1.1" 200 9264
+2025-05-28 08:26:55,893 - INFO - Successfully fetched https://divinity.uchicago.edu/admissions/PhDprogram
+2025-05-28 08:26:55,902 - INFO - Found overview in container: Doctoral students conduct original and advanced re...
+2025-05-28 08:26:55,903 - INFO - Added PhD course: Bible (Hebrew Bible, New Testament), Ph.D.
+2025-05-28 08:26:56,903 - INFO - Processing program: Biochemistry and Molecular Biophysics
+2025-05-28 08:26:56,904 - INFO - Extracting overview from: https://biosciences.uchicago.edu/programs/biochemistry-and-molecular-biophysics
+2025-05-28 08:26:56,904 - INFO - Fetching URL: https://biosciences.uchicago.edu/programs/biochemistry-and-molecular-biophysics
+2025-05-28 08:26:56,907 - DEBUG - Starting new HTTPS connection (1): biosciences.uchicago.edu:443

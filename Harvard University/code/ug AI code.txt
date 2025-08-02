@@ -1,0 +1,431 @@
+import pandas as pd
+import os
+import logging
+
+# Set up logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+# Input and output paths
+input_path = r"D:\python\Harvard University\harvard_ug_courses.csv"
+output_path = r"D:\python\Harvard University\harvard_ug_courses_enhanced.csv"
+
+# Define the 21 columns in the specified order
+columns = [
+    "Country", "Course Name", "Course Level", "University", "QS UNIVERSITY RANKING",
+    "OVERVIEW", "INTAKES", "Course Duration", "APPLICATION DEADLINE", "ELIGIBILITY REQUIREMENT",
+    "TUITION FEE", "TEST REQUIREMENTS", "Discipline", "Area of Study", "OVERALL REQUIRED SCORE",
+    "APPLICATION REQUIREMENTS", "JOB ROLE GUARANTEED", "TOP RECRUITERS", "SCHOLARSHIPS",
+    "Type of Scholarship", "Other Funding"
+]
+
+# Dictionary for AI-inferred mappings (simulating AI reasoning)
+course_mappings = {
+    "African and African American Studies": {
+        "Discipline": "African Studies",
+        "Area of Study": "Cultural Studies",
+        "Job Role": "Cultural Analyst, Nonprofit Coordinator",
+        "Recruiters": "NGOs, Smithsonian, UN Agencies"
+    },
+    "Anthropology": {
+        "Discipline": "Anthropology",
+        "Area of Study": "Anthropology",
+        "Job Role": "Anthropologist, Museum Curator",
+        "Recruiters": "National Geographic, UNESCO, Museums"
+    },
+    "Applied Mathematics": {
+        "Discipline": "Mathematics",
+        "Area of Study": "Applied Mathematics",
+        "Job Role": "Data Analyst, Quantitative Researcher",
+        "Recruiters": "Goldman Sachs, Jane Street, Palantir"
+    },
+    "Art, Film, and Visual Studies": {
+        "Discipline": "Art",
+        "Area of Study": "Visual Arts",
+        "Job Role": "Artist, Film Director",
+        "Recruiters": "Pixar, MoMA, Independent Studios"
+    },
+    "Astrophysics": {
+        "Discipline": "Physics",
+        "Area of Study": "Astrophysics",
+        "Job Role": "Astrophysicist, Research Scientist",
+        "Recruiters": "NASA, SpaceX, Caltech"
+    },
+    "Bioengineering": {
+        "Discipline": "Engineering",
+        "Area of Study": "Bioengineering",
+        "Job Role": "Biomedical Engineer, Research Scientist",
+        "Recruiters": "Medtronic, Johnson & Johnson, Pfizer"
+    },
+    "Biology": {
+        "Discipline": "Biology",
+        "Area of Study": "Biology",
+        "Job Role": "Biologist, Lab Researcher",
+        "Recruiters": "Amgen, Gilead Sciences, Novartis"
+    },
+    "Biomedical Engineering": {
+        "Discipline": "Engineering",
+        "Area of Study": "Biomedical Engineering",
+        "Job Role": "Biomedical Engineer, Medical Device Designer",
+        "Recruiters": "Stryker, Boston Scientific, GE Healthcare"
+    },
+    "Business Administration and Management": {
+        "Discipline": "Business",
+        "Area of Study": "Business Administration",
+        "Job Role": "Management Consultant, Business Analyst",
+        "Recruiters": "McKinsey, BCG, Deloitte"
+    },
+    "Chemical and Physical Biology": {
+        "Discipline": "Biology",
+        "Area of Study": "Chemical Biology",
+        "Job Role": "Biochemist, Research Scientist",
+        "Recruiters": "Merck, Genentech, Eli Lilly"
+    },
+    "Chemistry": {
+        "Discipline": "Chemistry",
+        "Area of Study": "Chemistry",
+        "Job Role": "Chemist, Pharmaceutical Researcher",
+        "Recruiters": "Pfizer, Dow, BASF"
+    },
+    "Chemistry and Physics": {
+        "Discipline": "Chemistry",
+        "Area of Study": "Chemical Physics",
+        "Job Role": "Chemist, Materials Scientist",
+        "Recruiters": "3M, DuPont, Intel"
+    },
+    "Classics": {
+        "Discipline": "Classics",
+        "Area of Study": "Classical Studies",
+        "Job Role": "Historian, Museum Curator",
+        "Recruiters": "Metropolitan Museum, Academic Institutions"
+    },
+    "Comparative Literature": {
+        "Discipline": "Literature",
+        "Area of Study": "Comparative Literature",
+        "Job Role": "Literary Critic, Editor",
+        "Recruiters": "Penguin Random House, The New Yorker"
+    },
+    "Comparative Study of Religion": {
+        "Discipline": "Religious Studies",
+        "Area of Study": "Comparative Religion",
+        "Job Role": "Religious Educator, Nonprofit Coordinator",
+        "Recruiters": "NGOs, Academic Institutions"
+    },
+    "Computer Science": {
+        "Discipline": "Computer Science",
+        "Area of Study": "Artificial Intelligence",
+        "Job Role": "Software Engineer, Data Scientist",
+        "Recruiters": "Google, Microsoft, Meta"
+    },
+    "Earth and Planetary Sciences": {
+        "Discipline": "Geosciences",
+        "Area of Study": "Earth Sciences",
+        "Job Role": "Geologist, Environmental Consultant",
+        "Recruiters": "ExxonMobil, USGS, Environmental Agencies"
+    },
+    "Economics": {
+        "Discipline": "Economics",
+        "Area of Study": "Economics",
+        "Job Role": "Economist, Financial Analyst",
+        "Recruiters": "Goldman Sachs, JPMorgan, McKinsey"
+    },
+    "Electrical Engineering": {
+        "Discipline": "Engineering",
+        "Area of Study": "Electrical Engineering",
+        "Job Role": "Electrical Engineer, Systems Designer",
+        "Recruiters": "Tesla, Intel, General Electric"
+    },
+    "Engineering Sciences": {
+        "Discipline": "Engineering",
+        "Area of Study": "Engineering Sciences",
+        "Job Role": "Engineer, Project Manager",
+        "Recruiters": "Boeing, Lockheed Martin, IBM"
+    },
+    "English": {
+        "Discipline": "English",
+        "Area of Study": "English Literature",
+        "Job Role": "Writer, Editor",
+        "Recruiters": "Hachette, The Atlantic, BBC"
+    },
+    "Environmental Science and Engineering": {
+        "Discipline": "Environmental Science",
+        "Area of Study": "Environmental Engineering",
+        "Job Role": "Environmental Engineer, Sustainability Consultant",
+        "Recruiters": "EPA, AECOM, Greenpeace"
+    },
+    "History": {
+        "Discipline": "History",
+        "Area of Study": "History",
+        "Job Role": "Historian, Archivist",
+        "Recruiters": "National Archives, Smithsonian, Universities"
+    },
+    "History and Literature": {
+        "Discipline": "History",
+        "Area of Study": "Historical Literature",
+        "Job Role": "Historian, Literary Analyst",
+        "Recruiters": "Academic Publishers, Libraries"
+    },
+    "History and Science": {
+        "Discipline": "History",
+        "Area of Study": "History of Science",
+        "Job Role": "Science Historian, Museum Curator",
+        "Recruiters": "Science Museums, Academic Institutions"
+    },
+    "History of Art": {
+        "Discipline": "Art History",
+        "Area of Study": "Art History",
+        "Job Role": "Art Historian, Curator",
+        "Recruiters": "Sotheby’s, Christie’s, Museums"
+    },
+    "History of Art and Architecture": {
+        "Discipline": "Art History",
+        "Area of Study": "Art and Architecture",
+        "Job Role": "Art Historian, Architectural Consultant",
+        "Recruiters": "MoMA, Getty Museum, Architectural Firms"
+    },
+    "Human Developmental and Regenerative Biology": {
+        "Discipline": "Biology",
+        "Area of Study": "Developmental Biology",
+        "Job Role": "Biologist, Genetic Researcher",
+        "Recruiters": "Regeneron, Moderna, Academic Labs"
+    },
+    "Integrative Biology": {
+        "Discipline": "Biology",
+        "Area of Study": "Integrative Biology",
+        "Job Role": "Biologist, Ecologist",
+        "Recruiters": "Conservation Organizations, Biotech Firms"
+    },
+    "International Relations": {
+        "Discipline": "Political Science",
+        "Area of Study": "International Relations",
+        "Job Role": "Policy Analyst, Diplomat",
+        "Recruiters": "State Department, UN, Think Tanks"
+    },
+    "Journalism": {
+        "Discipline": "Journalism",
+        "Area of Study": "Journalism",
+        "Job Role": "Journalist, Media Producer",
+        "Recruiters": "The New York Times, CNN, BBC"
+    },
+    "Legal Studies": {
+        "Discipline": "Law",
+        "Area of Study": "Legal Studies",
+        "Job Role": "Legal Analyst, Paralegal",
+        "Recruiters": "Law Firms, Government Agencies"
+    },
+    "Linguistics": {
+        "Discipline": "Linguistics",
+        "Area of Study": "Linguistics",
+        "Job Role": "Linguist, Language Consultant",
+        "Recruiters": "Google, Educational Institutions"
+    },
+    "Materials Science and Mechanical Engineering": {
+        "Discipline": "Engineering",
+        "Area of Study": "Materials Science",
+        "Job Role": "Materials Engineer, Mechanical Engineer",
+        "Recruiters": "Apple, General Motors, 3M"
+    },
+    "Mathematics": {
+        "Discipline": "Mathematics",
+        "Area of Study": "Mathematics",
+        "Job Role": "Mathematician, Actuary",
+        "Recruiters": "NSA, Aon, Renaissance Technologies"
+    },
+    "Mechanical Engineering": {
+        "Discipline": "Engineering",
+        "Area of Study": "Mechanical Engineering",
+        "Job Role": "Mechanical Engineer, Product Designer",
+        "Recruiters": "Ford, Boeing, Siemens"
+    },
+    "Molecular and Cellular Biology": {
+        "Discipline": "Biology",
+        "Area of Study": "Molecular Biology",
+        "Job Role": "Molecular Biologist, Biotech Researcher",
+        "Recruiters": "Biogen, Novartis, Roche"
+    },
+    "Music": {
+        "Discipline": "Music",
+        "Area of Study": "Music",
+        "Job Role": "Musician, Music Educator",
+        "Recruiters": "Orchestras, Music Schools"
+    },
+    "Near Eastern Languages and Civilizations": {
+        "Discipline": "Near Eastern Studies",
+        "Area of Study": "Near Eastern Civilizations",
+        "Job Role": "Cultural Historian, Translator",
+        "Recruiters": "Museums, Diplomatic Services"
+    },
+    "Neuroscience": {
+        "Discipline": "Neuroscience",
+        "Area of Study": "Neuroscience",
+        "Job Role": "Neuroscientist, Clinical Researcher",
+        "Recruiters": "Pfizer, NIH, Academic Labs"
+    },
+    "Philosophy": {
+        "Discipline": "Philosophy",
+        "Area of Study": "Philosophy",
+        "Job Role": "Philosopher, Ethics Consultant",
+        "Recruiters": "Think Tanks, Universities"
+    },
+    "Physics": {
+        "Discipline": "Physics",
+        "Area of Study": "Physics",
+        "Job Role": "Physicist, Research Scientist",
+        "Recruiters": "CERN, IBM, Raytheon"
+    },
+    "Psychology": {
+        "Discipline": "Psychology",
+        "Area of Study": "Psychology",
+        "Job Role": "Psychologist, HR Specialist",
+        "Recruiters": "Hospitals, Consulting Firms"
+    },
+    "Religion": {
+        "Discipline": "Religious Studies",
+        "Area of Study": "Religion",
+        "Job Role": "Religious Educator, Community Leader",
+        "Recruiters": "Nonprofits, Religious Organizations"
+    },
+    "Romance Languages and Literatures": {
+        "Discipline": "Literature",
+        "Area of Study": "Romance Languages",
+        "Job Role": "Translator, Literature Professor",
+        "Recruiters": "Publishing Houses, Universities"
+    },
+    "Slavic Languages and Literatures": {
+        "Discipline": "Literature",
+        "Area of Study": "Slavic Languages",
+        "Job Role": "Translator, Cultural Analyst",
+        "Recruiters": "Diplomatic Services, Academic Publishers"
+    },
+    "Social Studies": {
+        "Discipline": "Social Sciences",
+        "Area of Study": "Social Studies",
+        "Job Role": "Policy Analyst, Researcher",
+        "Recruiters": "Government Agencies, Brookings"
+    },
+    "Sociology": {
+        "Discipline": "Sociology",
+        "Area of Study": "Sociology",
+        "Job Role": "Sociologist, Social Researcher",
+        "Recruiters": "RAND, Pew Research, Nonprofits"
+    },
+    "South Asian Studies": {
+        "Discipline": "South Asian Studies",
+        "Area of Study": "South Asian Studies",
+        "Job Role": "Cultural Analyst, Development Specialist",
+        "Recruiters": "UNICEF, World Bank, NGOs"
+    },
+    "Special Concentrations": {
+        "Discipline": "Interdisciplinary Studies",
+        "Area of Study": "Custom Concentrations",
+        "Job Role": "Consultant, Researcher",
+        "Recruiters": "Varies by focus, Consulting Firms"
+    },
+    "Statistics": {
+        "Discipline": "Statistics",
+        "Area of Study": "Statistics",
+        "Job Role": "Statistician, Data Scientist",
+        "Recruiters": "Amazon, SAS, Ernst & Young"
+    },
+    "Studio Arts and Film": {
+        "Discipline": "Art",
+        "Area of Study": "Studio Arts",
+        "Job Role": "Artist, Filmmaker",
+        "Recruiters": "Disney, Warner Bros., Galleries"
+    },
+    "Theater, Dance, & Media": {
+        "Discipline": "Performing Arts",
+        "Area of Study": "Theater and Dance",
+        "Job Role": "Actor, Choreographer",
+        "Recruiters": "Broadway, Netflix, Dance Companies"
+    },
+    "Theater, Dance, and Media": {
+        "Discipline": "Performing Arts",
+        "Area of Study": "Theater and Dance",
+        "Job Role": "Actor, Choreographer",
+        "Recruiters": "Broadway, Netflix, Dance Companies"
+    },
+    "Women, Gender, and Sexuality": {
+        "Discipline": "Gender Studies",
+        "Area of Study": "Gender and Sexuality Studies",
+        "Job Role": "Advocate, Policy Analyst",
+        "Recruiters": "Human Rights Watch, Nonprofits"
+    }
+}
+
+def get_discipline_and_area(course_name):
+    """Get AI-inferred Discipline, Area of Study, Job Role, and Recruiters."""
+    mapping = course_mappings.get(course_name, None)
+    if mapping:
+        return (
+            mapping["Discipline"],
+            mapping["Area of Study"],
+            mapping["Job Role"],
+            mapping["Recruiters"]
+        )
+    # Fallback: Infer based on course name
+    logging.warning(f"No mapping for {course_name}. Inferring values.")
+    discipline = course_name.split(" and ")[0] if " and " in course_name else course_name
+    return discipline, course_name, "Specialist", "Varies by industry"
+
+try:
+    # Read the existing CSV
+    if not os.path.exists(input_path):
+        raise FileNotFoundError(f"Input CSV not found at {input_path}")
+    df = pd.read_csv(input_path)
+    logging.info(f"Read {len(df)} courses from {input_path}")
+
+    # Ensure required columns exist
+    if "Course Name" not in df.columns or "Overview" not in df.columns:
+        raise ValueError("Input CSV must contain 'Course Name' and 'Overview' columns")
+
+    # Create new DataFrame with 21 columns
+    enhanced_df = pd.DataFrame(columns=columns)
+
+    # Fill the columns
+    enhanced_df["Country"] = "US"  # Explicitly set Country to US
+    enhanced_df["Course Name"] = df["Course Name"]
+    enhanced_df["Course Level"] = "Undergraduate"
+    enhanced_df["University"] = "Harvard University"
+    enhanced_df["QS UNIVERSITY RANKING"] = "4"
+    enhanced_df["OVERVIEW"] = df["Overview"]
+    enhanced_df["INTAKES"] = "Fall"
+    enhanced_df["Course Duration"] = "4 years"
+    enhanced_df["APPLICATION DEADLINE"] = "November 1-January 1"
+    enhanced_df["ELIGIBILITY REQUIREMENT"] = "Completed 12th grade (Indian Higher Secondary School Certificate or equivalent), SAT or ACT, AP/IB/A-Level/State Boards, English proficiency tests (TOEFL/IELTS/Duolingo)"
+    enhanced_df["TUITION FEE"] = "$59,320-$86,926 (yearly)"
+    enhanced_df["TEST REQUIREMENTS"] = "SAT or ACT, TOEFL/IELTS"
+    enhanced_df["OVERALL REQUIRED SCORE"] = "No cutoff score, but typical SAT ~1450+ or ACT ~33+ if submitted"
+    enhanced_df["APPLICATION REQUIREMENTS"] = "Common Application or Coalition Application (with Harvard supplement). $85 fee (or waiver). 2 teacher recommendations. School Report and high school transcript, 5 short essays (150 words each), Midyear and Final School Reports (if admitted)"
+    enhanced_df["SCHOLARSHIPS"] = "https://goglobal.asu.edu/scholarship-search, https://college.harvard.edu/financial-aid"
+    enhanced_df["Type of Scholarship"] = "Need-Based, External Scholarships"
+    enhanced_df["Other Funding"] = ""
+
+    # Infer Discipline, Area of Study, Job Role, and Recruiters
+    disciplines, areas, job_roles, recruiters = [], [], [], []
+    for course_name in df["Course Name"]:
+        discipline, area, job_role, recruiter = get_discipline_and_area(course_name)
+        disciplines.append(discipline)
+        areas.append(area)
+        job_roles.append(job_role)
+        recruiters.append(recruiter)
+        logging.info(f"Inferred for {course_name}: Discipline={discipline}, Area={area}, Job Role={job_role}, Recruiters={recruiter}")
+
+    enhanced_df["Discipline"] = disciplines
+    enhanced_df["Area of Study"] = areas
+    enhanced_df["JOB ROLE GUARANTEED"] = job_roles
+    enhanced_df["TOP RECRUITERS"] = recruiters
+
+    # Verify Country column
+    if enhanced_df["Country"].isna().any() or (enhanced_df["Country"] != "US").any():
+        logging.warning("Country column contains unexpected values or NaN. Forcing 'US'.")
+        enhanced_df["Country"] = "US"
+    logging.info(f"Country column sample: {enhanced_df['Country'].head().tolist()}")
+
+    # Save the enhanced CSV
+    enhanced_df.to_csv(output_path, index=False)
+    print(f"Enhanced CSV saved to {output_path} with {len(enhanced_df)} courses")
+    logging.info(f"Enhanced CSV saved to {output_path} with {len(enhanced_df)} courses")
+
+except Exception as e:
+    print(f"An error occurred: {str(e)}")
+    logging.error(f"An error occurred: {str(e)}")

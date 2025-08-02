@@ -1,0 +1,313 @@
+from selenium import webdriver
+from selenium.webdriver.edge.service import Service
+from selenium.webdriver.edge.options import Options
+from selenium.webdriver.common.by import By
+from selenium.webdriver.support.ui import WebDriverWait
+from selenium.webdriver.support import expected_conditions as EC
+from bs4 import BeautifulSoup
+import pandas as pd
+import time
+import os
+import logging
+import re
+
+# Set up logging
+logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
+
+# Set up Selenium WebDriver for Microsoft Edge
+edge_options = Options()
+# edge_options.add_argument("--headless")  # Comment out headless mode for debugging
+service = Service(r"C:\WebDrivers\msedgedriver.exe")
+try:
+    driver = webdriver.Edge(service=service, options=edge_options)
+except Exception as e:
+    print(f"Failed to initialize WebDriver: {str(e)}")
+    logging.error(f"Failed to initialize WebDriver: {str(e)}")
+    exit(1)
+
+# Base URL and page range
+base_url = "https://www.harvard.edu/programs/?degree_levels=undergraduate"
+total_pages = 5
+
+# Lists to store data
+courses = []  # Will store course names with single degree, e.g., 'Anthropology, A.B.'
+overviews = []
+
+# Define valid bachelor degrees
+valid_degrees = {'A.B.', 'A.L.B.', 'S.B.'}
+
+# Output directory
+output_dir = r"D:\python\Harvard University"
+os.makedirs(output_dir, exist_ok=True)
+
+def scroll_to_element(element):
+    """Scroll the element into view using JavaScript."""
+    driver.execute_script("arguments[0].scrollIntoView({block: 'center', inline: 'center'});", element)
+    time.sleep(1)
+    logging.info("Scrolled to element")
+
+def construct_course_url(course_name):
+    """Construct a course URL from the course name."""
+    slug = re.sub(r'[^a-z0-9]+', '-', course_name.lower()).strip('-')
+    return f"https://www.harvard.edu/programs/{slug}/#undergraduate"
+
+try:
+    # Navigate to the first page
+    logging.info(f"Navigating to first page: {base_url}")
+    driver.get(base_url)
+    
+    for page in range(1, total_pages + 1):
+        # Wait for course buttons to load
+        try:
+            WebDriverWait(driver, 20).until(
+                EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+            )
+            logging.info(f"Course buttons loaded on page {page}")
+        except Exception as e:
+            logging.error(f"Failed to load course buttons on page {page}: {str(e)}")
+            break
+        
+        # Get page source and parse with BeautifulSoup
+        soup = BeautifulSoup(driver.page_source, "html.parser")
+        
+        # Find all course buttons
+        course_buttons = soup.find_all("button", class_="c-programs-item__title-link")
+        logging.info(f"Found {len(course_buttons)} course buttons on page {page}")
+        
+        if not course_buttons:
+            logging.warning(f"No course buttons found on page {page}. Stopping.")
+            break
+        
+        # Log the first course name to verify page content
+        first_course = course_buttons[0].find("h2", class_="c-programs-item__title").get_text(strip=True)
+        logging.info(f"First course on page {page}: {first_course}")
+        
+        for idx, button in enumerate(course_buttons):
+            # Extract course name
+            course_name_elem = button.find("h2", class_="c-programs-item__title")
+            course_name = course_name_elem.get_text(strip=True) if course_name_elem else "Unknown Course"
+            logging.info(f"Processing course {idx + 1} on page {page}: {course_name}")
+            
+            # Find the degree initials
+            parent_container = button.find_parent("div", class_="c-programs-item")
+            degree_initials = []
+            if parent_container:
+                initials_container = parent_container.find("div", class_="c-programs-item__initials")
+                if initials_container:
+                    initial_spans = initials_container.find_all("span", attrs={"aria-describedby": re.compile("certification-tooltip-*")})
+                    for span in initial_spans:
+                        degree = span.get_text(strip=True)
+                        if degree in valid_degrees:
+                            degree_initials.append(degree)
+                    logging.info(f"Found degrees for {course_name}: {degree_initials}")
+                else:
+                    logging.warning(f"No degree initials found for {course_name}")
+            else:
+                logging.warning(f"No parent container found for {course_name}")
+            
+            # Try to find the course URL
+            course_url = None
+            parent_link = button.find_parent("a")
+            if parent_link and "href" in parent_link.attrs:
+                course_url = parent_link["href"]
+                logging.info(f"Found course URL in parent <a>: {course_url}")
+            else:
+                container = button.find_parent("div", class_="c-programs-item")
+                if container:
+                    sibling_link = container.find("a", href=True)
+                    if sibling_link and "href" in sibling_link.attrs:
+                        course_url = sibling_link["href"]
+                        logging.info(f"Found course URL in sibling <a>: {course_url}")
+                if not course_url:
+                    course_url = construct_course_url(course_name)
+                    logging.info(f"Constructed course URL: {course_url}")
+            
+            if course_url and degree_initials:
+                logging.info(f"Navigating to course page: {course_url}")
+                driver.get(course_url)
+                time.sleep(2)
+                
+                # Wait for accordion content to load
+                try:
+                    WebDriverWait(driver, 20).until(
+                        EC.presence_of_element_located((By.CLASS_NAME, "c-accordion__content-container"))
+                    )
+                    course_soup = BeautifulSoup(driver.page_source, "html.parser")
+                    
+                    # Find all degree sections
+                    degree_sections = course_soup.find_all("div", class_="c-programs-accordion-content")
+                    for degree_section in degree_sections:
+                        degree_title_elem = degree_section.find("div", class_="c-programs-accordion-content__degree__title")
+                        if degree_title_elem:
+                            degree_full = degree_title_elem.get_text(strip=True)
+                            # Extract abbreviation (e.g., A.B.) from full degree name (e.g., Bachelor of Arts (A.B.))
+                            degree_abbr_match = re.search(r'\((.*?)\)', degree_full)
+                            degree_abbr = degree_abbr_match.group(1) if degree_abbr_match else None
+                            
+                            if degree_abbr and degree_abbr in degree_initials:
+                                # Extract overview
+                                overview_elem = degree_section.find("div", class_="c-programs-accordion-content__description")
+                                overview_text = overview_elem.get_text(strip=True) if overview_elem else "No overview found for this degree"
+                                logging.info(f"Found overview for {course_name}, {degree_abbr}: {overview_text[:100]}...")
+                                
+                                # Append course-degree combination
+                                course_name_with_degree = f"{course_name}, {degree_abbr}"
+                                courses.append(course_name_with_degree)
+                                overviews.append(overview_text)
+                            else:
+                                logging.warning(f"Degree {degree_full} not in expected initials for {course_name}")
+                        else:
+                            logging.warning(f"No degree title found in section for {course_name}")
+                except Exception as e:
+                    logging.error(f"Failed to load degree sections for {course_name}: {str(e)}")
+                    # Fallback: append each degree with a generic overview failure message
+                    for degree in degree_initials:
+                        course_name_with_degree = f"{course_name}, {degree}"
+                        courses.append(course_name_with_degree)
+                        overviews.append("Failed to load overview")
+                        logging.warning(f"Fallback: Added {course_name_with_degree} with failed overview")
+            else:
+                logging.warning(f"No valid course URL or degrees found for {course_name}")
+                # Append each degree with a no-URL message
+                for degree in degree_initials:
+                    course_name_with_degree = f"{course_name}, {degree}"
+                    courses.append(course_name_with_degree)
+                    overviews.append("No course URL available")
+                    logging.warning(f"Added {course_name_with_degree} with no URL")
+            
+            # Return to main page
+            logging.info(f"Returning to main page {page}")
+            driver.get(base_url)
+            
+            # Wait for main page to reload and navigate to correct page
+            try:
+                WebDriverWait(driver, 20).until(
+                    EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+                )
+                if page > 1:
+                    for _ in range(1, page):
+                        next_button = WebDriverWait(driver, 10).until(
+                            EC.element_to_be_clickable((By.CLASS_NAME, "c-pagination__link--next"))
+                        )
+                        scroll_to_element(next_button)
+                        driver.execute_script("arguments[0].click();", next_button)
+                        WebDriverWait(driver, 20).until(
+                            EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+                        )
+                        time.sleep(2)
+            except Exception as e:
+                logging.error(f"Failed to reload main page {page}: {str(e)}")
+                break
+        
+        print(f"Completed scraping page {page} with {len(courses)} courses so far")
+        
+        # Navigate to the next page if not the last page
+        if page < total_pages:
+            for attempt in range(2):
+                try:
+                    pagination_buttons = driver.find_elements(By.CLASS_NAME, "c-pagination__link")
+                    logging.info(f"Found {len(pagination_buttons)} pagination buttons")
+                    for btn in pagination_buttons:
+                        btn_text = btn.find_element(By.CLASS_NAME, "a-btn__text").text
+                        is_active = "active" in btn.get_attribute("class")
+                        logging.info(f"Pagination button: text={btn_text}, active={is_active}")
+                    
+                    next_page_button = WebDriverWait(driver, 10).until(
+                        EC.element_to_be_clickable((By.XPATH, f"//button[contains(@class, 'c-pagination__link') and .//span[text()='{page + 1}']]"))
+                    )
+                    logging.info(f"Attempt {attempt + 1}: Clicking pagination button for page {page + 1}")
+                    scroll_to_element(next_page_button)
+                    driver.execute_script("arguments[0].click();", next_page_button)
+                    
+                    WebDriverWait(driver, 20).until(
+                        EC.staleness_of(next_page_button)
+                    )
+                    WebDriverWait(driver, 20).until(
+                        EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+                    )
+                    
+                    active_page = driver.find_element(By.CSS_SELECTOR, "button.c-pagination__link.active").find_element(By.CLASS_NAME, "a-btn__text").text
+                    if active_page != str(page + 1):
+                        logging.warning(f"Expected page {page + 1}, but active page is {active_page}")
+                    
+                    soup = BeautifulSoup(driver.page_source, "html.parser")
+                    new_first_course = soup.find("button", class_="c-programs-item__title-link").find("h2").get_text(strip=True)
+                    if new_first_course == first_course:
+                        logging.warning(f"Page {page + 1} has the same first course as page {page}: {new_first_course}")
+                    else:
+                        logging.info(f"Page {page + 1} first course: {new_first_course}")
+                    
+                    time.sleep(3)
+                    break
+                except Exception as e:
+                    logging.error(f"Attempt {attempt + 1}: Failed to click pagination button for page {page + 1}: {str(e)}")
+                    if attempt == 1:
+                        try:
+                            next_button = WebDriverWait(driver, 10).until(
+                                EC.element_to_be_clickable((By.CLASS_NAME, "c-pagination__link--next"))
+                            )
+                            logging.info(f"Falling back to clicking 'Next' button for page {page + 1}")
+                            scroll_to_element(next_button)
+                            driver.execute_script("arguments[0].click();", next_button)
+                            WebDriverWait(driver, 20).until(
+                                EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+                            )
+                            active_page = driver.find_element(By.CSS_SELECTOR, "button.c-pagination__link.active").find_element(By.CLASS_NAME, "a-btn__text").text
+                            if active_page != str(page + 1):
+                                logging.warning(f"Next button navigation: Expected page {page + 1}, but active page is {active_page}")
+                            soup = BeautifulSoup(driver.page_source, "html.parser")
+                            new_first_course = soup.find("button", class_="c-programs-item__title-link").find("h2").get_text(strip=True)
+                            if new_first_course == first_course:
+                                logging.warning(f"Next button navigation: Page {page + 1} has same first course: {new_first_course}")
+                            else:
+                                logging.info(f"Next button navigation: Page {page + 1} first course: {new_first_course}")
+                            time.sleep(3)
+                            break
+                        except Exception as e2:
+                            logging.error(f"Next button navigation to page {page + 1} failed: {str(e2)}")
+                            logging.info(f"Falling back to URL navigation for page {page + 1}")
+                            next_url = base_url if page + 1 == 1 else f"{base_url}&page={page + 1}"
+                            driver.get(next_url)
+                            try:
+                                WebDriverWait(driver, 20).until(
+                                    EC.presence_of_all_elements_located((By.CLASS_NAME, "c-programs-item__title-link"))
+                                )
+                                soup = BeautifulSoup(driver.page_source, "html.parser")
+                                new_first_course = soup.find("button", class_="c-programs-item__title-link").find("h2").get_text(strip=True)
+                                if new_first_course == first_course:
+                                    logging.warning(f"URL navigation to page {page + 1} failed to change content: {new_first_course}")
+                                else:
+                                    logging.info(f"URL navigation to page {page + 1} succeeded: {new_first_course}")
+                                time.sleep(3)
+                                break
+                            except Exception as e3:
+                                logging.error(f"URL navigation to page {page + 1} failed: {str(e3)}")
+                                raise
+
+    # Check if data was collected
+    if courses:
+        # Create DataFrame
+        df = pd.DataFrame({
+            "Course Name": courses,
+            "Overview": overviews
+        })
+        
+        # Save to CSV in specified directory
+        output_path = os.path.join(output_dir, "harvard_ug_courses.csv")
+        df.to_csv(output_path, index=False)
+        print(f"Data saved to {output_path} with {len(df)} courses")
+        logging.info(f"Data saved to {output_path} with {len(df)} courses")
+    else:
+        print("No data collected. CSV file not created.")
+        logging.error("No data collected. CSV file not created.")
+
+except Exception as e:
+    print(f"An error occurred: {str(e)}")
+    logging.error(f"An error occurred: {str(e)}")
+
+finally:
+    try:
+        driver.quit()
+        logging.info("Browser closed")
+    except NameError:
+        logging.info("Browser was not initialized, skipping quit")
